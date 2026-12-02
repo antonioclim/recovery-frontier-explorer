@@ -1,0 +1,215 @@
+[
+  {
+    "dependency": "numpy",
+    "version": "2.3.5",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "license_metadata_excerpt": "Copyright (c) 2005-2025, NumPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted provided that the",
+    "installed_license_files": [
+      "numpy-2.3.5.dist-info/LICENSE.txt",
+      "numpy/_core/include/numpy/random/LICENSE.txt",
+      "numpy/ma/LICENSE",
+      "numpy/random/LICENSE.md"
+    ],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "scipy",
+    "version": "1.17.0",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "license_metadata_excerpt": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permit",
+    "installed_license_files": [
+      "scipy-1.17.0.dist-info/LICENSE.txt",
+      "scipy/_lib/_uarray/LICENSE",
+      "scipy/fft/_pocketfft/LICENSE.md",
+      "scipy/integrate/LICENSE_DOP",
+      "scipy/spatial/qhull_src/COPYING_QHULL.txt"
+    ],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "networkx",
+    "version": "3.6.1",
+    "license_expression": "BSD-3-Clause",
+    "license_classifiers": [],
+    "license_metadata_excerpt": "",
+    "installed_license_files": [
+      "networkx-3.6.1.dist-info/licenses/LICENSE.txt"
+    ],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "CairoSVG",
+    "version": "2.8.2",
+    "license_expression": null,
+    "license_classifiers": [],
+    "license_metadata_excerpt": "LGPL-3.0-or-later",
+    "installed_license_files": [
+      "cairosvg-2.8.2.dist-info/licenses/LICENSE"
+    ],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "cairocffi",
+    "version": "1.7.1",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "license_metadata_excerpt": "",
+    "installed_license_files": [
+      "cairocffi-1.7.1.dist-info/LICENSE"
+    ],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "cffi",
+    "version": "2.0.0",
+    "license_expression": "MIT",
+    "license_classifiers": [],
+    "license_metadata_excerpt": "",
+    "installed_license_files": [
+      "cffi-2.0.0.dist-info/licenses/AUTHORS",
+      "cffi-2.0.0.dist-info/licenses/LICENSE"
+    ],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "cssselect2",
+    "version": "0.9.0",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "license_metadata_excerpt": "",
+    "installed_license_files": [
+      "cssselect2-0.9.0.dist-info/licenses/LICENSE"
+    ],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "defusedxml",
+    "version": "0.7.1",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: Python Software Foundation License"
+    ],
+    "license_metadata_excerpt": "PSFL",
+    "installed_license_files": [
+      "defusedxml-0.7.1.dist-info/LICENSE"
+    ],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "tinycss2",
+    "version": "1.5.1",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "license_metadata_excerpt": "",
+    "installed_license_files": [
+      "tinycss2-1.5.1.dist-info/licenses/LICENSE"
+    ],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "webencodings",
+    "version": "0.5.1",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: BSD License"
+    ],
+    "license_metadata_excerpt": "BSD",
+    "installed_license_files": [],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "pycparser",
+    "version": "3.0",
+    "license_expression": "BSD-3-Clause",
+    "license_classifiers": [],
+    "license_metadata_excerpt": "",
+    "installed_license_files": [
+      "pycparser-3.0.dist-info/licenses/LICENSE"
+    ],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "Pillow",
+    "version": "12.3.0",
+    "license_expression": "MIT-CMU",
+    "license_classifiers": [],
+    "license_metadata_excerpt": "",
+    "installed_license_files": [
+      "pillow-12.3.0.dist-info/licenses/LICENSE"
+    ],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "lxml",
+    "version": "6.1.1",
+    "license_expression": null,
+    "license_classifiers": [],
+    "license_metadata_excerpt": "BSD-3-Clause",
+    "installed_license_files": [
+      "lxml-6.1.1.dist-info/licenses/LICENSE.txt",
+      "lxml-6.1.1.dist-info/licenses/LICENSES.txt"
+    ],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "playwright",
+    "version": "1.57.0",
+    "license_expression": "Apache-2.0",
+    "license_classifiers": [],
+    "license_metadata_excerpt": "",
+    "installed_license_files": [
+      "playwright-1.57.0.dist-info/licenses/LICENSE",
+      "playwright/driver/LICENSE",
+      "playwright/driver/package/LICENSE"
+    ],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "pyee",
+    "version": "13.0.1",
+    "license_expression": null,
+    "license_classifiers": [
+      "License :: OSI Approved :: MIT License"
+    ],
+    "license_metadata_excerpt": "MIT",
+    "installed_license_files": [
+      "pyee-13.0.1.dist-info/licenses/LICENSE"
+    ],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "greenlet",
+    "version": "3.5.1",
+    "license_expression": "MIT AND PSF-2.0",
+    "license_classifiers": [],
+    "license_metadata_excerpt": "",
+    "installed_license_files": [
+      "greenlet-3.5.1.dist-info/licenses/LICENSE",
+      "greenlet-3.5.1.dist-info/licenses/LICENSE.PSF"
+    ],
+    "bundled_in_release": false
+  },
+  {
+    "dependency": "typing_extensions",
+    "version": "4.16.0",
+    "license_expression": "PSF-2.0",
+    "license_classifiers": [],
+    "license_metadata_excerpt": "",
+    "installed_license_files": [
+      "typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+    ],
+    "bundled_in_release": false
+  }
+]

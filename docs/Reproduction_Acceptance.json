@@ -1,0 +1,309 @@
+{
+  "mode": "full",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "steps": [
+    {
+      "script": "geometry10",
+      "returncode": 0,
+      "seconds": 1.617,
+      "outputs": [
+        {
+          "file": "results/Geometry_10.json",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "script": "erasure10",
+      "returncode": 0,
+      "seconds": 1.151,
+      "outputs": [
+        {
+          "file": "results/Erasure_10.json",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "script": "minimax10",
+      "returncode": 0,
+      "seconds": 2.501,
+      "outputs": [
+        {
+          "file": "results/Decoder_10.json",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "script": "static10",
+      "returncode": 0,
+      "seconds": 1.055,
+      "outputs": [
+        {
+          "file": "results/Static_10.json",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "script": "aggregate10",
+      "returncode": 0,
+      "seconds": 0.734,
+      "outputs": [
+        {
+          "file": "results/Aggregate_10.json",
+          "byte_identical": true
+        },
+        {
+          "file": "results/Figure_Source_10.tsv",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "script": "ternary11",
+      "returncode": 0,
+      "seconds": 1.847,
+      "outputs": [
+        {
+          "file": "results/Ternary_11.json",
+          "byte_identical": true
+        },
+        {
+          "file": "results/Ternary_11.tsv",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "script": "boundary_source",
+      "returncode": 0,
+      "seconds": 0.637,
+      "outputs": [
+        {
+          "file": "results/Fig3_Boundary_Source.tsv",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "script": "decoder_audit11",
+      "returncode": 0,
+      "seconds": 1.514,
+      "outputs": [
+        {
+          "file": "results/Decoder_Audit_11.json",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "script": "raw_affected11",
+      "returncode": 0,
+      "seconds": 1.879,
+      "outputs": [
+        {
+          "file": "results/Raw_Affected_11.json",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "script": "proof_audit11",
+      "returncode": 0,
+      "seconds": 0.795,
+      "outputs": [
+        {
+          "file": "results/Proof_Audit_11.json",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "script": "bec_exponent12",
+      "returncode": 0,
+      "seconds": 20.683,
+      "outputs": [
+        {
+          "file": "results/BEC_Exponent_12.json",
+          "byte_identical": true
+        },
+        {
+          "file": "results/BEC_Exponent_Figure_Source.tsv",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "script": "finite_optimum12",
+      "returncode": 0,
+      "seconds": 7.628,
+      "outputs": [
+        {
+          "file": "results/Finite_Optimum_12.json",
+          "byte_identical": true
+        },
+        {
+          "file": "results/Finite_Ratio_Figure_Source.tsv",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "script": "check_historical",
+      "returncode": 0,
+      "seconds": 0.768,
+      "outputs": []
+    },
+    {
+      "script": "design_example13",
+      "returncode": 0,
+      "seconds": 0.729,
+      "outputs": [
+        {
+          "file": "results/Exact_Inverse_Budget_Example.json",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "script": "check14",
+      "returncode": 0,
+      "seconds": 12.009,
+      "outputs": [
+        {
+          "file": "results/Critical_Window_14.tsv",
+          "byte_identical": true
+        },
+        {
+          "file": "results/Critical_Window_14_Exact.json",
+          "byte_identical": true
+        },
+        {
+          "file": "results/Focused_Results_14.json",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "script": "check_prototype14",
+      "returncode": 0,
+      "seconds": 7.825,
+      "outputs": [
+        {
+          "file": "results/Prototype_Acceptance_14.json",
+          "byte_identical": true
+        },
+        {
+          "file": "results/Example_Certificate_14.json",
+          "byte_identical": true
+        }
+      ]
+    },
+    {
+      "script": "figures15",
+      "returncode": 0,
+      "seconds": 11.913,
+      "outputs": [
+        {
+          "file": "source_data/Fig1_Code_E.tsv",
+          "byte_identical": true
+        },
+        {
+          "file": "source_data/Fig1_Code_O.tsv",
+          "byte_identical": true
+        },
+        {
+          "file": "source_data/Fig4_Inverse_Source.tsv",
+          "byte_identical": true
+        },
+        {
+          "file": "source_data/Fig5_Ternary_Differences.tsv",
+          "byte_identical": true
+        },
+        {
+          "file": "source_data/Supplementary_Fig1_Comparisons.tsv",
+          "byte_identical": true
+        },
+        {
+          "file": "audit/Figure_Inventory_15.json",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Fig1_EqualDistances_Reversal.odg",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Fig1_EqualDistances_Reversal.png",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Fig1_EqualDistances_Reversal.svg",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Fig2_Exponents.odg",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Fig2_Exponents.png",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Fig2_Exponents.svg",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Fig3_Relative_Recovery.odg",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Fig3_Relative_Recovery.png",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Fig3_Relative_Recovery.svg",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Fig4_Critical_Window_and_Inverse.odg",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Fig4_Critical_Window_and_Inverse.png",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Fig4_Critical_Window_and_Inverse.svg",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Fig5_Ternary_Boundary.odg",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Fig5_Ternary_Boundary.png",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Fig5_Ternary_Boundary.svg",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Supplementary_Fig1_Decoder_and_Design.odg",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Supplementary_Fig1_Decoder_and_Design.png",
+          "byte_identical": true
+        },
+        {
+          "file": "figures/Supplementary_Fig1_Decoder_and_Design.svg",
+          "byte_identical": true
+        }
+      ]
+    }
+  ],
+  "scope": "Archived exact and synthetic evidence only; no device-level validation."
+}

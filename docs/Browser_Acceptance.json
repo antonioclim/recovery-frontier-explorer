@@ -1,0 +1,197 @@
+{
+  "status": "PASS",
+  "browser_version": "144.0.7559.96",
+  "offline": true,
+  "navigation": "HTML bytes loaded into offline Chromium document; file:// navigation blocked by managed browser policy",
+  "http_requests": 0,
+  "page_errors": [],
+  "checks": [
+    {
+      "type": "exact_certificate_pair",
+      "blocks": 1,
+      "interval": [
+        "2/5",
+        "1/2"
+      ],
+      "target": "73/100",
+      "budget": 4
+    },
+    {
+      "type": "exact_csv_byte_comparison",
+      "families": 2
+    },
+    {
+      "type": "inverse_example_button"
+    },
+    {
+      "type": "exact_certificate_pair",
+      "blocks": 1,
+      "interval": [
+        "0",
+        "0"
+      ],
+      "target": "1",
+      "budget": 2
+    },
+    {
+      "type": "exact_certificate_pair",
+      "blocks": 1,
+      "interval": [
+        "1",
+        "1"
+      ],
+      "target": "1/4",
+      "budget": 0
+    },
+    {
+      "type": "exact_certificate_pair",
+      "blocks": 2,
+      "interval": [
+        "0.2",
+        "0.5"
+      ],
+      "target": "1/5",
+      "budget": 5
+    },
+    {
+      "type": "exact_certificate_pair",
+      "blocks": 3,
+      "interval": [
+        "1/7",
+        "3/7"
+      ],
+      "target": "1/100",
+      "budget": 10
+    },
+    {
+      "type": "exact_certificate_pair",
+      "blocks": 8,
+      "interval": [
+        "1/10",
+        "1/4"
+      ],
+      "target": "1/1000",
+      "budget": 16
+    },
+    {
+      "type": "exact_certificate_pair",
+      "blocks": 16,
+      "interval": [
+        "1/2",
+        "1/2"
+      ],
+      "target": "0",
+      "budget": 1000000000
+    },
+    {
+      "type": "exact_certificate_pair",
+      "blocks": 64,
+      "interval": [
+        "1/4",
+        "1/4"
+      ],
+      "target": "1/10",
+      "budget": 128
+    },
+    {
+      "type": "invalid_input_rejected",
+      "field": "blocks",
+      "value": "0"
+    },
+    {
+      "type": "invalid_input_rejected",
+      "field": "blocks",
+      "value": "513"
+    },
+    {
+      "type": "invalid_input_rejected",
+      "field": "lo",
+      "value": "0.8"
+    },
+    {
+      "type": "invalid_input_rejected",
+      "field": "hi",
+      "value": "1/0"
+    },
+    {
+      "type": "invalid_input_rejected",
+      "field": "target",
+      "value": "1.1"
+    },
+    {
+      "type": "invalid_input_rejected",
+      "field": "lo",
+      "value": "0.0000001"
+    },
+    {
+      "type": "invalid_input_rejected",
+      "field": "budget",
+      "value": "-1"
+    },
+    {
+      "type": "geometry_exact",
+      "rows": 4
+    },
+    {
+      "type": "geometry_exact",
+      "rows": 4
+    },
+    {
+      "type": "geometry_exact",
+      "rows": 3
+    },
+    {
+      "type": "geometry_duplicate_rejected"
+    },
+    {
+      "type": "ternary_exact",
+      "delta": "1/2",
+      "q": "1/20"
+    },
+    {
+      "type": "ternary_exact",
+      "delta": "0",
+      "q": "1/20"
+    },
+    {
+      "type": "ternary_exact",
+      "delta": "1/2",
+      "q": "0"
+    },
+    {
+      "type": "ternary_exact",
+      "delta": "1",
+      "q": "1/2"
+    },
+    {
+      "type": "ternary_scope_rejected"
+    },
+    {
+      "type": "critical_window_labelled_approximation"
+    },
+    {
+      "type": "exact_certificate_pair",
+      "blocks": 512,
+      "interval": [
+        "123457/1000000",
+        "123457/1000000"
+      ],
+      "target": "1/1000000",
+      "budget": 1024
+    },
+    {
+      "type": "max_precision_and_blocks_csv_cap"
+    },
+    {
+      "type": "cancelled_no_stale_result"
+    },
+    {
+      "type": "changed_input_invalidates_result"
+    },
+    {
+      "type": "mobile_no_horizontal_overflow"
+    }
+  ],
+  "export_files_checked": 20,
+  "seconds": 44.842
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this software and its associated reproducibility materials if you use them."
+title: "Equal distances, unequal recoverability under constrained physical access: Recovery Frontier Explorer and reproducibility materials"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Clim
+    given-names: Antonio
+    affiliation: "Bucharest University of Economic Studies"
+    orcid: "https://orcid.org/0000-0003-4745-0431"
+license: MIT
+keywords:
+  - coding theory
+  - recoverability
+  - query complexity
+  - binary erasure channel
+  - robust inverse design

@@ -1,0 +1,9 @@
+{
+  "cli_smoke": true,
+  "external_dependencies": 0,
+  "independent_certificate_checks": 7,
+  "marginal_identity_checks": 168,
+  "max_blocks": 512,
+  "max_blocks_precision_checks": 2,
+  "tampered_certificates_rejected": 9
+}

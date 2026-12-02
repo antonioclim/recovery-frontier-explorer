@@ -1,0 +1,30 @@
+{
+  "discounted_recurrence_checks": 714,
+  "inherited_BEC_figure_values_checked": 404,
+  "magnitudes": [
+    {
+      "M": 4,
+      "n": 4,
+      "rate_half_K": 3,
+      "r": 0.9571067811865476,
+      "exponent_per_information_bit": 0.014613438222121534,
+      "max_single_block_full_BEC_difference": 0.0263671875
+    },
+    {
+      "M": 8,
+      "n": 64,
+      "rate_half_K": 62,
+      "r": 0.9785533905932737,
+      "exponent_per_information_bit": 0.00034967628905557867,
+      "max_single_block_full_BEC_difference": 0.0007241796115950548
+    },
+    {
+      "M": 16,
+      "n": 16384,
+      "rate_half_K": 16381,
+      "r": 0.9892766952966369,
+      "exponent_per_information_bit": 6.581535737212418e-07,
+      "max_single_block_full_BEC_difference": 1.4033915266447504e-06
+    }
+  ]
+}

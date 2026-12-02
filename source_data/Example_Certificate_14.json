@@ -1,0 +1,36 @@
+{
+  "blocks": 1,
+  "budget": 4,
+  "delta_interval": [
+    "2/5",
+    "1/2"
+  ],
+  "family": "O",
+  "full_success_interval": [
+    "47/64",
+    "511/625"
+  ],
+  "model": "four_label_product_homogeneous_independent_BEC_once_unit_uniform_v1",
+  "optimistic_inverse": {
+    "budget": 4,
+    "predecessor": "7/10",
+    "status": "optimal",
+    "success": "511/625"
+  },
+  "physical_coordinates": 4,
+  "policy": "first informative unread coordinate in first unfinished block; MAP any surviving label",
+  "robust_inverse": {
+    "budget": 4,
+    "predecessor": "5/8",
+    "status": "optimal",
+    "success": "47/64"
+  },
+  "robust_target_met": true,
+  "success_interval": [
+    "47/64",
+    "511/625"
+  ],
+  "target": "73/100",
+  "units": "whole-message probability; budget in unit-cost physical reads",
+  "worst_endpoint": "1/2"
+}

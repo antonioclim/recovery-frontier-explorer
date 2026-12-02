@@ -1,0 +1,389 @@
+{
+  "critical": {
+    "alternate_unweighted_comparisons": 18,
+    "bound_below_one": 26,
+    "cases": 27,
+    "central_rows": [
+      {
+        "absolute_error_to_window_limit": 0.14810887320799754,
+        "b": 0,
+        "blocks": 16,
+        "budget": 32,
+        "conservative_error_bound": 0.6230912830002904,
+        "counting_normalised_E": 1.0,
+        "counting_normalised_O": 0.4305691185102721,
+        "critical_window_limit": 0.28246024530227454,
+        "delta": "60061/500000",
+        "exact_ratio_rounded": 0.4305691185102721,
+        "finite_normal_error": 0.15157295720229386,
+        "normal_finite": 0.2789961613079782,
+        "x": -0.5
+      },
+      {
+        "absolute_error_to_window_limit": 0.14636677171975887,
+        "b": 0,
+        "blocks": 16,
+        "budget": 32,
+        "conservative_error_bound": 0.6880137510053452,
+        "counting_normalised_E": 1.0,
+        "counting_normalised_O": 0.6463667717197589,
+        "critical_window_limit": 0.5,
+        "delta": "122561/500000",
+        "exact_ratio_rounded": 0.6463667717197589,
+        "finite_normal_error": 0.14636738478607952,
+        "normal_finite": 0.49999938693367935,
+        "x": 0
+      },
+      {
+        "absolute_error_to_window_limit": 0.1128501076863947,
+        "b": 0,
+        "blocks": 16,
+        "budget": 32,
+        "conservative_error_bound": 0.7482807102475335,
+        "counting_normalised_E": 1.0,
+        "counting_normalised_O": 0.8303898623841202,
+        "critical_window_limit": 0.7175397546977255,
+        "delta": "185061/500000",
+        "exact_ratio_rounded": 0.8303898623841202,
+        "finite_normal_error": 0.11048432496539373,
+        "normal_finite": 0.7199055374187264,
+        "x": 0.5
+      },
+      {
+        "absolute_error_to_window_limit": 0.07500091278079796,
+        "b": 0,
+        "blocks": 64,
+        "budget": 128,
+        "conservative_error_bound": 0.3290842060219601,
+        "counting_normalised_E": 1.0,
+        "counting_normalised_O": 0.3574611580830725,
+        "critical_window_limit": 0.28246024530227454,
+        "delta": "91311/500000",
+        "exact_ratio_rounded": 0.3574611580830725,
+        "finite_normal_error": 0.0759808847263082,
+        "normal_finite": 0.2814802733567643,
+        "x": -0.5
+      },
+      {
+        "absolute_error_to_window_limit": 0.07999984328207732,
+        "b": 0,
+        "blocks": 64,
+        "budget": 128,
+        "conservative_error_bound": 0.3440068755026726,
+        "counting_normalised_E": 1.0,
+        "counting_normalised_O": 0.5799998432820773,
+        "critical_window_limit": 0.5,
+        "delta": "122561/500000",
+        "exact_ratio_rounded": 0.5799998432820773,
+        "finite_normal_error": 0.08000106941471863,
+        "normal_finite": 0.4999987738673587,
+        "x": 0
+      },
+      {
+        "absolute_error_to_window_limit": 0.06420160228799165,
+        "b": 0,
+        "blocks": 64,
+        "budget": 128,
+        "conservative_error_bound": 0.35836281330490793,
+        "counting_normalised_E": 1.0,
+        "counting_normalised_O": 0.7817413569857171,
+        "critical_window_limit": 0.7175397546977255,
+        "delta": "153811/500000",
+        "exact_ratio_rounded": 0.7817413569857171,
+        "finite_normal_error": 0.06374547635618744,
+        "normal_finite": 0.7179958806295297,
+        "x": 0.5
+      },
+      {
+        "absolute_error_to_window_limit": 0.03696212968019491,
+        "b": 0,
+        "blocks": 256,
+        "budget": 512,
+        "conservative_error_bound": 0.16836806289876494,
+        "counting_normalised_E": 1.0,
+        "counting_normalised_O": 0.31942237498246945,
+        "critical_window_limit": 0.28246024530227454,
+        "delta": "13367/62500",
+        "exact_ratio_rounded": 0.31942237498246945,
+        "finite_normal_error": 0.0372718857475432,
+        "normal_finite": 0.28215048923492625,
+        "x": -0.5
+      },
+      {
+        "absolute_error_to_window_limit": 0.04115466803594625,
+        "b": 0,
+        "blocks": 256,
+        "budget": 512,
+        "conservative_error_bound": 0.17200343775133642,
+        "counting_normalised_E": 1.0,
+        "counting_normalised_O": 0.5411546680359463,
+        "critical_window_limit": 0.5,
+        "delta": "122561/500000",
+        "exact_ratio_rounded": 0.5411546680359463,
+        "finite_normal_error": 0.04115712030122881,
+        "normal_finite": 0.49999754773471744,
+        "x": 0
+      },
+      {
+        "absolute_error_to_window_limit": 0.03406554067489609,
+        "b": 0,
+        "blocks": 256,
+        "budget": 512,
+        "conservative_error_bound": 0.17556696525502358,
+        "counting_normalised_E": 1.0,
+        "counting_normalised_O": 0.7516052953726216,
+        "critical_window_limit": 0.7175397546977255,
+        "delta": "69093/250000",
+        "exact_ratio_rounded": 0.7516052953726216,
+        "finite_normal_error": 0.034017577477669536,
+        "normal_finite": 0.717587717894952,
+        "x": 0.5
+      }
+    ],
+    "delta_c": 0.24512233375330722,
+    "kappa": 1.151096730544156,
+    "max_finite_normal_error": 0.19457729369019416,
+    "max_window_limit_error": 0.18105685195509358,
+    "mu_prime": 1.1913728385276305,
+    "sigma_c": 1.0349893340105614
+  },
+  "endpoint_examples": [
+    {
+      "blocks": 1,
+      "budget": 0,
+      "delta_interval": [
+        "0",
+        "1"
+      ],
+      "family": "E",
+      "full_success_interval": [
+        "1/4",
+        "1"
+      ],
+      "model": "four_label_product_homogeneous_independent_BEC_once_unit_uniform_v1",
+      "optimistic_inverse": {
+        "budget": 0,
+        "predecessor": null,
+        "status": "optimal",
+        "success": "1/4"
+      },
+      "physical_coordinates": 4,
+      "policy": "first informative unread coordinate in first unfinished block; MAP any surviving label",
+      "robust_inverse": {
+        "budget": 0,
+        "predecessor": null,
+        "status": "optimal",
+        "success": "1/4"
+      },
+      "robust_target_met": true,
+      "success_interval": [
+        "1/4",
+        "1/4"
+      ],
+      "target": "1/4",
+      "units": "whole-message probability; budget in unit-cost physical reads",
+      "worst_endpoint": "1"
+    },
+    {
+      "blocks": 1,
+      "budget": 0,
+      "delta_interval": [
+        "0",
+        "1"
+      ],
+      "family": "O",
+      "full_success_interval": [
+        "1/4",
+        "1"
+      ],
+      "model": "four_label_product_homogeneous_independent_BEC_once_unit_uniform_v1",
+      "optimistic_inverse": {
+        "budget": 0,
+        "predecessor": null,
+        "status": "optimal",
+        "success": "1/4"
+      },
+      "physical_coordinates": 4,
+      "policy": "first informative unread coordinate in first unfinished block; MAP any surviving label",
+      "robust_inverse": {
+        "budget": 0,
+        "predecessor": null,
+        "status": "optimal",
+        "success": "1/4"
+      },
+      "robust_target_met": true,
+      "success_interval": [
+        "1/4",
+        "1/4"
+      ],
+      "target": "1/4",
+      "units": "whole-message probability; budget in unit-cost physical reads",
+      "worst_endpoint": "1"
+    }
+  ],
+  "examples": [
+    {
+      "blocks": 1,
+      "budget": 2,
+      "delta_interval": [
+        "2/5",
+        "1/2"
+      ],
+      "family": "E",
+      "full_success_interval": [
+        "23/32",
+        "101/125"
+      ],
+      "model": "four_label_product_homogeneous_independent_BEC_once_unit_uniform_v1",
+      "optimistic_inverse": {
+        "budget": 2,
+        "predecessor": "2/5",
+        "status": "optimal",
+        "success": "16/25"
+      },
+      "physical_coordinates": 4,
+      "policy": "first informative unread coordinate in first unfinished block; MAP any surviving label",
+      "robust_inverse": {
+        "budget": 2,
+        "predecessor": "3/8",
+        "status": "optimal",
+        "success": "9/16"
+      },
+      "robust_target_met": true,
+      "success_interval": [
+        "9/16",
+        "16/25"
+      ],
+      "target": "11/20",
+      "units": "whole-message probability; budget in unit-cost physical reads",
+      "worst_endpoint": "1/2"
+    },
+    {
+      "blocks": 1,
+      "budget": 2,
+      "delta_interval": [
+        "2/5",
+        "1/2"
+      ],
+      "family": "O",
+      "full_success_interval": [
+        "47/64",
+        "511/625"
+      ],
+      "model": "four_label_product_homogeneous_independent_BEC_once_unit_uniform_v1",
+      "optimistic_inverse": {
+        "budget": 2,
+        "predecessor": "2/5",
+        "status": "optimal",
+        "success": "11/20"
+      },
+      "physical_coordinates": 4,
+      "policy": "first informative unread coordinate in first unfinished block; MAP any surviving label",
+      "robust_inverse": {
+        "budget": 3,
+        "predecessor": "1/2",
+        "status": "optimal",
+        "success": "5/8"
+      },
+      "robust_target_met": false,
+      "success_interval": [
+        "1/2",
+        "11/20"
+      ],
+      "target": "11/20",
+      "units": "whole-message probability; budget in unit-cost physical reads",
+      "worst_endpoint": "1/2"
+    },
+    {
+      "blocks": 1,
+      "budget": 2,
+      "delta_interval": [
+        "2/5",
+        "1/2"
+      ],
+      "family": "E",
+      "full_success_interval": [
+        "23/32",
+        "101/125"
+      ],
+      "model": "four_label_product_homogeneous_independent_BEC_once_unit_uniform_v1",
+      "optimistic_inverse": {
+        "budget": 3,
+        "predecessor": "16/25",
+        "status": "optimal",
+        "success": "101/125"
+      },
+      "physical_coordinates": 4,
+      "policy": "first informative unread coordinate in first unfinished block; MAP any surviving label",
+      "robust_inverse": {
+        "budget": null,
+        "full_success": "23/32",
+        "status": "infeasible"
+      },
+      "robust_target_met": false,
+      "success_interval": [
+        "9/16",
+        "16/25"
+      ],
+      "target": "73/100",
+      "units": "whole-message probability; budget in unit-cost physical reads",
+      "worst_endpoint": "1/2"
+    },
+    {
+      "blocks": 1,
+      "budget": 2,
+      "delta_interval": [
+        "2/5",
+        "1/2"
+      ],
+      "family": "O",
+      "full_success_interval": [
+        "47/64",
+        "511/625"
+      ],
+      "model": "four_label_product_homogeneous_independent_BEC_once_unit_uniform_v1",
+      "optimistic_inverse": {
+        "budget": 4,
+        "predecessor": "7/10",
+        "status": "optimal",
+        "success": "511/625"
+      },
+      "physical_coordinates": 4,
+      "policy": "first informative unread coordinate in first unfinished block; MAP any surviving label",
+      "robust_inverse": {
+        "budget": 4,
+        "predecessor": "5/8",
+        "status": "optimal",
+        "success": "47/64"
+      },
+      "robust_target_met": false,
+      "success_interval": [
+        "1/2",
+        "11/20"
+      ],
+      "target": "73/100",
+      "units": "whole-message probability; budget in unit-cost physical reads",
+      "worst_endpoint": "1/2"
+    }
+  ],
+  "finite": {
+    "budget_monotonicity": 168,
+    "coupling": 588,
+    "delta_monotonicity": 588,
+    "endpoint": 28,
+    "fixed_policy": 196,
+    "full_read": 28,
+    "geometry_invariance": 84,
+    "inverse": 376,
+    "raw_optimum": 196,
+    "robust_interval": 588
+  },
+  "geometry": {
+    "discounted_optima": 20,
+    "full_read_gap": 14,
+    "proper_distances": 268,
+    "proper_splits": 512
+  },
+  "negative_input_cases": 6,
+  "scope": "targeted mathematical checks only; no new device or general synthetic sample"
+}

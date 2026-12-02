@@ -1,0 +1,984 @@
+figure	series	x	y	interpretation
+1	E hard	0	1	one four-message block; hard B=2
+1	O hard	0	3/4	one four-message block; hard B=2
+1	E full	0	1	one four-message block; all 4 coordinates
+1	O full	0	1	one four-message block; all 4 coordinates
+1	E hard	1/100	39601/40000	one four-message block; hard B=2
+1	O hard	1/100	149/200	one four-message block; hard B=2
+1	E full	1/100	3999403/4000000	one four-message block; all 4 coordinates
+1	O full	1/100	399940399/400000000	one four-message block; all 4 coordinates
+1	E hard	1/50	9801/10000	one four-message block; hard B=2
+1	O hard	1/50	37/50	one four-message block; hard B=2
+1	E full	1/50	499703/500000	one four-message block; all 4 coordinates
+1	O full	1/50	24985199/25000000	one four-message block; all 4 coordinates
+1	E hard	3/100	38809/40000	one four-message block; hard B=2
+1	O hard	3/100	147/200	one four-message block; hard B=2
+1	E full	3/100	3994681/4000000	one four-message block; all 4 coordinates
+1	O full	3/100	399470719/400000000	one four-message block; all 4 coordinates
+1	E hard	1/25	2401/2500	one four-message block; hard B=2
+1	O hard	1/25	73/100	one four-message block; hard B=2
+1	E full	1/25	62353/62500	one four-message block; all 4 coordinates
+1	O full	1/25	1558849/1562500	one four-message block; all 4 coordinates
+1	E hard	1/20	1521/1600	one four-message block; hard B=2
+1	O hard	1/20	29/40	one four-message block; hard B=2
+1	E full	1/20	31883/32000	one four-message block; all 4 coordinates
+1	O full	1/20	637679/640000	one four-message block; all 4 coordinates
+1	E hard	3/50	9409/10000	one four-message block; hard B=2
+1	O hard	3/50	18/25	one four-message block; hard B=2
+1	E full	3/50	497381/500000	one four-message block; all 4 coordinates
+1	O full	3/50	24870319/25000000	one four-message block; all 4 coordinates
+1	E hard	7/100	37249/40000	one four-message block; hard B=2
+1	O hard	7/100	143/200	one four-message block; hard B=2
+1	E full	7/100	3971629/4000000	one four-message block; all 4 coordinates
+1	O full	7/100	397194799/400000000	one four-message block; all 4 coordinates
+1	E hard	2/25	576/625	one four-message block; hard B=2
+1	O hard	2/25	71/100	one four-message block; hard B=2
+1	E full	2/25	15481/15625	one four-message block; all 4 coordinates
+1	O full	2/25	387071/390625	one four-message block; all 4 coordinates
+1	E hard	9/100	36481/40000	one four-message block; hard B=2
+1	O hard	9/100	141/200	one four-message block; hard B=2
+1	E full	9/100	3953587/4000000	one four-message block; all 4 coordinates
+1	O full	9/100	395425039/400000000	one four-message block; all 4 coordinates
+1	E hard	1/10	361/400	one four-message block; hard B=2
+1	O hard	1/10	7/10	one four-message block; hard B=2
+1	E full	1/10	3943/4000	one four-message block; all 4 coordinates
+1	O full	1/10	39439/40000	one four-message block; all 4 coordinates
+1	E hard	11/100	35721/40000	one four-message block; hard B=2
+1	O hard	11/100	139/200	one four-message block; hard B=2
+1	E full	11/100	3931393/4000000	one four-message block; all 4 coordinates
+1	O full	11/100	393257759/400000000	one four-message block; all 4 coordinates
+1	E hard	3/25	2209/2500	one four-message block; hard B=2
+1	O hard	3/25	69/100	one four-message block; hard B=2
+1	E full	3/25	61231/62500	one four-message block; all 4 coordinates
+1	O full	3/25	1531369/1562500	one four-message block; all 4 coordinates
+1	E hard	13/100	34969/40000	one four-message block; hard B=2
+1	O hard	13/100	137/200	one four-message block; hard B=2
+1	E full	13/100	3905191/4000000	one four-message block; all 4 coordinates
+1	O full	13/100	390710239/400000000	one four-message block; all 4 coordinates
+1	E hard	7/50	8649/10000	one four-message block; hard B=2
+1	O hard	7/50	17/25	one four-message block; hard B=2
+1	E full	7/50	486329/500000	one four-message block; all 4 coordinates
+1	O full	7/50	24331199/25000000	one four-message block; all 4 coordinates
+1	E hard	3/20	1369/1600	one four-message block; hard B=2
+1	O hard	3/20	27/40	one four-message block; hard B=2
+1	E full	3/20	31001/32000	one four-message block; all 4 coordinates
+1	O full	3/20	620479/640000	one four-message block; all 4 coordinates
+1	E hard	4/25	529/625	one four-message block; hard B=2
+1	O hard	4/25	67/100	one four-message block; hard B=2
+1	E full	4/25	15073/15625	one four-message block; all 4 coordinates
+1	O full	4/25	377161/390625	one four-message block; all 4 coordinates
+1	E hard	17/100	33489/40000	one four-message block; hard B=2
+1	O hard	17/100	133/200	one four-message block; hard B=2
+1	E full	17/100	3841339/4000000	one four-message block; all 4 coordinates
+1	O full	17/100	384541679/400000000	one four-message block; all 4 coordinates
+1	E hard	9/50	8281/10000	one four-message block; hard B=2
+1	O hard	9/50	33/50	one four-message block; hard B=2
+1	E full	9/50	477887/500000	one four-message block; all 4 coordinates
+1	O full	9/50	23924239/25000000	one four-message block; all 4 coordinates
+1	E hard	19/100	32761/40000	one four-message block; hard B=2
+1	O hard	19/100	131/200	one four-message block; hard B=2
+1	E full	19/100	3803977/4000000	one four-message block; all 4 coordinates
+1	O full	19/100	380953279/400000000	one four-message block; all 4 coordinates
+1	E hard	1/5	81/100	one four-message block; hard B=2
+1	O hard	1/5	13/20	one four-message block; hard B=2
+1	E full	1/5	473/500	one four-message block; all 4 coordinates
+1	O full	1/5	2369/2500	one four-message block; all 4 coordinates
+1	E hard	21/100	32041/40000	one four-message block; hard B=2
+1	O hard	21/100	129/200	one four-message block; hard B=2
+1	E full	21/100	3763183/4000000	one four-message block; all 4 coordinates
+1	O full	21/100	377049919/400000000	one four-message block; all 4 coordinates
+1	E hard	11/50	7921/10000	one four-message block; hard B=2
+1	O hard	11/50	16/25	one four-message block; hard B=2
+1	E full	11/50	467693/500000	one four-message block; all 4 coordinates
+1	O full	11/50	23436559/25000000	one four-message block; all 4 coordinates
+1	E hard	23/100	31329/40000	one four-message block; hard B=2
+1	O hard	23/100	127/200	one four-message block; hard B=2
+1	E full	23/100	3719101/4000000	one four-message block; all 4 coordinates
+1	O full	23/100	372846959/400000000	one four-message block; all 4 coordinates
+1	E hard	6/25	484/625	one four-message block; hard B=2
+1	O hard	6/25	63/100	one four-message block; hard B=2
+1	E full	6/25	14437/15625	one four-message block; all 4 coordinates
+1	O full	6/25	361951/390625	one four-message block; all 4 coordinates
+1	E hard	1/4	49/64	one four-message block; hard B=2
+1	O hard	1/4	5/8	one four-message block; hard B=2
+1	E full	1/4	235/256	one four-message block; all 4 coordinates
+1	O full	1/4	943/1024	one four-message block; all 4 coordinates
+1	E hard	13/50	7569/10000	one four-message block; hard B=2
+1	O hard	13/50	31/50	one four-message block; hard B=2
+1	E full	13/50	455891/500000	one four-message block; all 4 coordinates
+1	O full	13/50	22875839/25000000	one four-message block; all 4 coordinates
+1	E hard	27/100	29929/40000	one four-message block; hard B=2
+1	O hard	27/100	123/200	one four-message block; hard B=2
+1	E full	27/100	3621649/4000000	one four-message block; all 4 coordinates
+1	O full	27/100	363601759/400000000	one four-message block; all 4 coordinates
+1	E hard	7/25	1849/2500	one four-message block; hard B=2
+1	O hard	7/25	61/100	one four-message block; hard B=2
+1	E full	7/25	56179/62500	one four-message block; all 4 coordinates
+1	O full	7/25	1410649/1562500	one four-message block; all 4 coordinates
+1	E hard	29/100	29241/40000	one four-message block; hard B=2
+1	O hard	29/100	121/200	one four-message block; hard B=2
+1	E full	29/100	3568567/4000000	one four-message block; all 4 coordinates
+1	O full	29/100	358588319/400000000	one four-message block; all 4 coordinates
+1	E hard	3/10	289/400	one four-message block; hard B=2
+1	O hard	3/10	3/5	one four-message block; hard B=2
+1	E full	3/10	3541/4000	one four-message block; all 4 coordinates
+1	O full	3/10	35599/40000	one four-message block; all 4 coordinates
+1	E hard	31/100	28561/40000	one four-message block; hard B=2
+1	O hard	31/100	119/200	one four-message block; hard B=2
+1	E full	31/100	3512773/4000000	one four-message block; all 4 coordinates
+1	O full	31/100	353332879/400000000	one four-message block; all 4 coordinates
+1	E hard	8/25	441/625	one four-message block; hard B=2
+1	O hard	8/25	59/100	one four-message block; hard B=2
+1	E full	8/25	13609/15625	one four-message block; all 4 coordinates
+1	O full	8/25	342401/390625	one four-message block; all 4 coordinates
+1	E hard	33/100	27889/40000	one four-message block; hard B=2
+1	O hard	33/100	117/200	one four-message block; hard B=2
+1	E full	33/100	3454411/4000000	one four-message block; all 4 coordinates
+1	O full	33/100	347848879/400000000	one four-message block; all 4 coordinates
+1	E hard	17/50	6889/10000	one four-message block; hard B=2
+1	O hard	17/50	29/50	one four-message block; hard B=2
+1	E full	17/50	428039/500000	one four-message block; all 4 coordinates
+1	O full	17/50	21564079/25000000	one four-message block; all 4 coordinates
+1	E hard	7/20	1089/1600	one four-message block; hard B=2
+1	O hard	7/20	23/40	one four-message block; hard B=2
+1	E full	7/20	27149/32000	one four-message block; all 4 coordinates
+1	O full	7/20	547439/640000	one four-message block; all 4 coordinates
+1	E hard	9/25	1681/2500	one four-message block; hard B=2
+1	O hard	9/25	57/100	one four-message block; hard B=2
+1	E full	9/25	52537/62500	one four-message block; all 4 coordinates
+1	O full	9/25	1325089/1562500	one four-message block; all 4 coordinates
+1	E hard	37/100	26569/40000	one four-message block; hard B=2
+1	O hard	37/100	113/200	one four-message block; hard B=2
+1	E full	37/100	3330559/4000000	one four-message block; all 4 coordinates
+1	O full	37/100	336247039/400000000	one four-message block; all 4 coordinates
+1	E hard	19/50	6561/10000	one four-message block; hard B=2
+1	O hard	19/50	14/25	one four-message block; hard B=2
+1	E full	19/50	412277/500000	one four-message block; all 4 coordinates
+1	O full	19/50	20826479/25000000	one four-message block; all 4 coordinates
+1	E hard	39/100	25921/40000	one four-message block; hard B=2
+1	O hard	39/100	111/200	one four-message block; hard B=2
+1	E full	39/100	3265357/4000000	one four-message block; all 4 coordinates
+1	O full	39/100	330154159/400000000	one four-message block; all 4 coordinates
+1	E hard	2/5	16/25	one four-message block; hard B=2
+1	O hard	2/5	11/20	one four-message block; hard B=2
+1	E full	2/5	101/125	one four-message block; all 4 coordinates
+1	O full	2/5	511/625	one four-message block; all 4 coordinates
+1	E hard	41/100	25281/40000	one four-message block; hard B=2
+1	O hard	41/100	109/200	one four-message block; hard B=2
+1	E full	41/100	3198163/4000000	one four-message block; all 4 coordinates
+1	O full	41/100	323882639/400000000	one four-message block; all 4 coordinates
+1	E hard	21/50	6241/10000	one four-message block; hard B=2
+1	O hard	21/50	27/50	one four-message block; hard B=2
+1	E full	21/50	395483/500000	one four-message block; all 4 coordinates
+1	O full	21/50	20042719/25000000	one four-message block; all 4 coordinates
+1	E hard	43/100	24649/40000	one four-message block; hard B=2
+1	O hard	43/100	107/200	one four-message block; hard B=2
+1	E full	43/100	3129121/4000000	one four-message block; all 4 coordinates
+1	O full	43/100	317443999/400000000	one four-message block; all 4 coordinates
+1	E hard	11/25	1521/2500	one four-message block; hard B=2
+1	O hard	11/25	53/100	one four-message block; hard B=2
+1	E full	11/25	48343/62500	one four-message block; all 4 coordinates
+1	O full	11/25	1227209/1562500	one four-message block; all 4 coordinates
+1	E hard	9/20	961/1600	one four-message block; hard B=2
+1	O hard	9/20	21/40	one four-message block; hard B=2
+1	E full	9/20	24467/32000	one four-message block; all 4 coordinates
+1	O full	9/20	497359/640000	one four-message block; all 4 coordinates
+1	E hard	23/50	5929/10000	one four-message block; hard B=2
+1	O hard	23/50	13/25	one four-message block; hard B=2
+1	E full	23/50	377801/500000	one four-message block; all 4 coordinates
+1	O full	23/50	19218559/25000000	one four-message block; all 4 coordinates
+1	E hard	47/100	23409/40000	one four-message block; hard B=2
+1	O hard	47/100	103/200	one four-message block; hard B=2
+1	E full	47/100	2986069/4000000	one four-message block; all 4 coordinates
+1	O full	47/100	304109519/400000000	one four-message block; all 4 coordinates
+1	E hard	12/25	361/625	one four-message block; hard B=2
+1	O hard	12/25	51/100	one four-message block; hard B=2
+1	E full	12/25	11521/15625	one four-message block; all 4 coordinates
+1	O full	12/25	293641/390625	one four-message block; all 4 coordinates
+1	E hard	49/100	22801/40000	one four-message block; hard B=2
+1	O hard	49/100	101/200	one four-message block; hard B=2
+1	E full	49/100	2912347/4000000	one four-message block; all 4 coordinates
+1	O full	49/100	297234799/400000000	one four-message block; all 4 coordinates
+1	E hard	1/2	9/16	one four-message block; hard B=2
+1	O hard	1/2	1/2	one four-message block; hard B=2
+1	E full	1/2	23/32	one four-message block; all 4 coordinates
+1	O full	1/2	47/64	one four-message block; all 4 coordinates
+1	E hard	51/100	22201/40000	one four-message block; hard B=2
+1	O hard	51/100	99/200	one four-message block; hard B=2
+1	E full	51/100	2837353/4000000	one four-message block; all 4 coordinates
+1	O full	51/100	290235199/400000000	one four-message block; all 4 coordinates
+1	E hard	13/25	1369/2500	one four-message block; hard B=2
+1	O hard	13/25	49/100	one four-message block; hard B=2
+1	E full	13/25	43741/62500	one four-message block; all 4 coordinates
+1	O full	13/25	1119889/1562500	one four-message block; all 4 coordinates
+1	E hard	53/100	21609/40000	one four-message block; hard B=2
+1	O hard	53/100	97/200	one four-message block; hard B=2
+1	E full	53/100	2761231/4000000	one four-message block; all 4 coordinates
+1	O full	53/100	283120319/400000000	one four-message block; all 4 coordinates
+1	E hard	27/50	5329/10000	one four-message block; hard B=2
+1	O hard	27/50	12/25	one four-message block; hard B=2
+1	E full	27/50	340349/500000	one four-message block; all 4 coordinates
+1	O full	27/50	17470159/25000000	one four-message block; all 4 coordinates
+1	E hard	11/20	841/1600	one four-message block; hard B=2
+1	O hard	11/20	19/40	one four-message block; hard B=2
+1	E full	11/20	21473/32000	one four-message block; all 4 coordinates
+1	O full	11/20	441439/640000	one four-message block; all 4 coordinates
+1	E hard	14/25	324/625	one four-message block; hard B=2
+1	O hard	14/25	47/100	one four-message block; hard B=2
+1	E full	14/25	10333/15625	one four-message block; all 4 coordinates
+1	O full	14/25	265871/390625	one four-message block; all 4 coordinates
+1	E hard	57/100	20449/40000	one four-message block; hard B=2
+1	O hard	57/100	93/200	one four-message block; hard B=2
+1	E full	57/100	2606179/4000000	one four-message block; all 4 coordinates
+1	O full	57/100	268581199/400000000	one four-message block; all 4 coordinates
+1	E hard	29/50	5041/10000	one four-message block; hard B=2
+1	O hard	29/50	23/50	one four-message block; hard B=2
+1	E full	29/50	320867/500000	one four-message block; all 4 coordinates
+1	O full	29/50	16555519/25000000	one four-message block; all 4 coordinates
+1	E hard	59/100	19881/40000	one four-message block; hard B=2
+1	O hard	59/100	91/200	one four-message block; hard B=2
+1	E full	59/100	2527537/4000000	one four-message block; all 4 coordinates
+1	O full	59/100	261174239/400000000	one four-message block; all 4 coordinates
+1	E hard	3/5	49/100	one four-message block; hard B=2
+1	O hard	3/5	9/20	one four-message block; hard B=2
+1	E full	3/5	311/500	one four-message block; all 4 coordinates
+1	O full	3/5	1609/2500	one four-message block; all 4 coordinates
+1	E hard	61/100	19321/40000	one four-message block; hard B=2
+1	O hard	61/100	89/200	one four-message block; hard B=2
+1	E full	61/100	2448343/4000000	one four-message block; all 4 coordinates
+1	O full	61/100	253686559/400000000	one four-message block; all 4 coordinates
+1	E hard	31/50	4761/10000	one four-message block; hard B=2
+1	O hard	31/50	11/25	one four-message block; hard B=2
+1	E full	31/50	301073/500000	one four-message block; all 4 coordinates
+1	O full	31/50	15619679/25000000	one four-message block; all 4 coordinates
+1	E hard	63/100	18769/40000	one four-message block; hard B=2
+1	O hard	63/100	87/200	one four-message block; hard B=2
+1	E full	63/100	2368741/4000000	one four-message block; all 4 coordinates
+1	O full	63/100	246125839/400000000	one four-message block; all 4 coordinates
+1	E hard	16/25	289/625	one four-message block; hard B=2
+1	O hard	16/25	43/100	one four-message block; hard B=2
+1	E full	16/25	9097/15625	one four-message block; all 4 coordinates
+1	O full	16/25	236641/390625	one four-message block; all 4 coordinates
+1	E hard	13/20	729/1600	one four-message block; hard B=2
+1	O hard	13/20	17/40	one four-message block; hard B=2
+1	E full	13/20	18311/32000	one four-message block; all 4 coordinates
+1	O full	13/20	381599/640000	one four-message block; all 4 coordinates
+1	E hard	33/50	4489/10000	one four-message block; hard B=2
+1	O hard	33/50	21/50	one four-message block; hard B=2
+1	E full	33/50	281111/500000	one four-message block; all 4 coordinates
+1	O full	33/50	14666479/25000000	one four-message block; all 4 coordinates
+1	E hard	67/100	17689/40000	one four-message block; hard B=2
+1	O hard	67/100	83/200	one four-message block; hard B=2
+1	E full	67/100	2208889/4000000	one four-message block; all 4 coordinates
+1	O full	67/100	230814079/400000000	one four-message block; all 4 coordinates
+1	E hard	17/25	1089/2500	one four-message block; hard B=2
+1	O hard	17/25	41/100	one four-message block; hard B=2
+1	E full	17/25	33889/62500	one four-message block; all 4 coordinates
+1	O full	17/25	886529/1562500	one four-message block; all 4 coordinates
+1	E hard	69/100	17161/40000	one four-message block; hard B=2
+1	O hard	69/100	81/200	one four-message block; hard B=2
+1	E full	69/100	2128927/4000000	one four-message block; all 4 coordinates
+1	O full	69/100	223076479/400000000	one four-message block; all 4 coordinates
+1	E hard	7/10	169/400	one four-message block; hard B=2
+1	O hard	7/10	2/5	one four-message block; hard B=2
+1	E full	7/10	2089/4000	one four-message block; all 4 coordinates
+1	O full	7/10	21919/40000	one four-message block; all 4 coordinates
+1	E hard	71/100	16641/40000	one four-message block; hard B=2
+1	O hard	71/100	79/200	one four-message block; hard B=2
+1	E full	71/100	2049133/4000000	one four-message block; all 4 coordinates
+1	O full	71/100	215292719/400000000	one four-message block; all 4 coordinates
+1	E hard	18/25	256/625	one four-message block; hard B=2
+1	O hard	18/25	39/100	one four-message block; hard B=2
+1	E full	18/25	7849/15625	one four-message block; all 4 coordinates
+1	O full	18/25	206431/390625	one four-message block; all 4 coordinates
+1	E hard	73/100	16129/40000	one four-message block; hard B=2
+1	O hard	73/100	77/200	one four-message block; hard B=2
+1	E full	73/100	1969651/4000000	one four-message block; all 4 coordinates
+1	O full	73/100	207468559/400000000	one four-message block; all 4 coordinates
+1	E hard	37/50	3969/10000	one four-message block; hard B=2
+1	O hard	37/50	19/50	one four-message block; hard B=2
+1	E full	37/50	241259/500000	one four-message block; all 4 coordinates
+1	O full	37/50	12721439/25000000	one four-message block; all 4 coordinates
+1	E hard	3/4	25/64	one four-message block; hard B=2
+1	O hard	3/4	3/8	one four-message block; hard B=2
+1	E full	3/4	121/256	one four-message block; all 4 coordinates
+1	O full	3/4	511/1024	one four-message block; all 4 coordinates
+1	E hard	19/25	961/2500	one four-message block; hard B=2
+1	O hard	19/25	37/100	one four-message block; hard B=2
+1	E full	19/25	28927/62500	one four-message block; all 4 coordinates
+1	O full	19/25	764329/1562500	one four-message block; all 4 coordinates
+1	E hard	77/100	15129/40000	one four-message block; hard B=2
+1	O hard	77/100	73/200	one four-message block; hard B=2
+1	E full	77/100	1812199/4000000	one four-message block; all 4 coordinates
+1	O full	77/100	191720159/400000000	one four-message block; all 4 coordinates
+1	E hard	39/50	3721/10000	one four-message block; hard B=2
+1	O hard	39/50	9/25	one four-message block; hard B=2
+1	E full	39/50	221657/500000	one four-message block; all 4 coordinates
+1	O full	39/50	11735359/25000000	one four-message block; all 4 coordinates
+1	E hard	79/100	14641/40000	one four-message block; hard B=2
+1	O hard	79/100	71/200	one four-message block; hard B=2
+1	E full	79/100	1734517/4000000	one four-message block; all 4 coordinates
+1	O full	79/100	183805519/400000000	one four-message block; all 4 coordinates
+1	E hard	4/5	9/25	one four-message block; hard B=2
+1	O hard	4/5	7/20	one four-message block; hard B=2
+1	E full	4/5	53/125	one four-message block; all 4 coordinates
+1	O full	4/5	281/625	one four-message block; all 4 coordinates
+1	E hard	81/100	14161/40000	one four-message block; hard B=2
+1	O hard	81/100	69/200	one four-message block; hard B=2
+1	E full	81/100	1657723/4000000	one four-message block; all 4 coordinates
+1	O full	81/100	175869679/400000000	one four-message block; all 4 coordinates
+1	E hard	41/50	3481/10000	one four-message block; hard B=2
+1	O hard	41/50	17/50	one four-message block; hard B=2
+1	E full	41/50	202463/500000	one four-message block; all 4 coordinates
+1	O full	41/50	10743439/25000000	one four-message block; all 4 coordinates
+1	E hard	83/100	13689/40000	one four-message block; hard B=2
+1	O hard	83/100	67/200	one four-message block; hard B=2
+1	E full	83/100	1581961/4000000	one four-message block; all 4 coordinates
+1	O full	83/100	167916479/400000000	one four-message block; all 4 coordinates
+1	E hard	21/25	841/2500	one four-message block; hard B=2
+1	O hard	21/25	33/100	one four-message block; hard B=2
+1	E full	21/25	24133/62500	one four-message block; all 4 coordinates
+1	O full	21/25	640369/1562500	one four-message block; all 4 coordinates
+1	E hard	17/20	529/1600	one four-message block; hard B=2
+1	O hard	17/20	13/40	one four-message block; hard B=2
+1	E full	17/20	12059/32000	one four-message block; all 4 coordinates
+1	O full	17/20	255919/640000	one four-message block; all 4 coordinates
+1	E hard	43/50	3249/10000	one four-message block; hard B=2
+1	O hard	43/50	8/25	one four-message block; hard B=2
+1	E full	43/50	183821/500000	one four-message block; all 4 coordinates
+1	O full	43/50	9747599/25000000	one four-message block; all 4 coordinates
+1	E hard	87/100	12769/40000	one four-message block; hard B=2
+1	O hard	87/100	63/200	one four-message block; hard B=2
+1	E full	87/100	1434109/4000000	one four-message block; all 4 coordinates
+1	O full	87/100	151971439/400000000	one four-message block; all 4 coordinates
+1	E hard	22/25	196/625	one four-message block; hard B=2
+1	O hard	22/25	31/100	one four-message block; hard B=2
+1	E full	22/25	5461/15625	one four-message block; all 4 coordinates
+1	O full	22/25	144511/390625	one four-message block; all 4 coordinates
+1	E hard	89/100	12321/40000	one four-message block; hard B=2
+1	O hard	89/100	61/200	one four-message block; hard B=2
+1	E full	89/100	1362307/4000000	one four-message block; all 4 coordinates
+1	O full	89/100	143985359/400000000	one four-message block; all 4 coordinates
+1	E hard	9/10	121/400	one four-message block; hard B=2
+1	O hard	9/10	3/10	one four-message block; hard B=2
+1	E full	9/10	1327/4000	one four-message block; all 4 coordinates
+1	O full	9/10	13999/40000	one four-message block; all 4 coordinates
+1	E hard	91/100	11881/40000	one four-message block; hard B=2
+1	O hard	91/100	59/200	one four-message block; hard B=2
+1	E full	91/100	1292113/4000000	one four-message block; all 4 coordinates
+1	O full	91/100	135993439/400000000	one four-message block; all 4 coordinates
+1	E hard	23/25	729/2500	one four-message block; hard B=2
+1	O hard	23/25	29/100	one four-message block; hard B=2
+1	E full	23/25	19651/62500	one four-message block; all 4 coordinates
+1	O full	23/25	515609/1562500	one four-message block; all 4 coordinates
+1	E hard	93/100	11449/40000	one four-message block; hard B=2
+1	O hard	93/100	57/200	one four-message block; hard B=2
+1	E full	93/100	1223671/4000000	one four-message block; all 4 coordinates
+1	O full	93/100	127997599/400000000	one four-message block; all 4 coordinates
+1	E hard	47/50	2809/10000	one four-message block; hard B=2
+1	O hard	47/50	7/25	one four-message block; hard B=2
+1	E full	47/50	148769/500000	one four-message block; all 4 coordinates
+1	O full	47/50	7749919/25000000	one four-message block; all 4 coordinates
+1	E hard	19/20	441/1600	one four-message block; hard B=2
+1	O hard	19/20	11/40	one four-message block; hard B=2
+1	E full	19/20	9257/32000	one four-message block; all 4 coordinates
+1	O full	19/20	191999/640000	one four-message block; all 4 coordinates
+1	E hard	24/25	169/625	one four-message block; hard B=2
+1	O hard	24/25	27/100	one four-message block; hard B=2
+1	E full	24/25	4393/15625	one four-message block; all 4 coordinates
+1	O full	24/25	113281/390625	one four-message block; all 4 coordinates
+1	E hard	97/100	10609/40000	one four-message block; hard B=2
+1	O hard	97/100	53/200	one four-message block; hard B=2
+1	E full	97/100	1092619/4000000	one four-message block; all 4 coordinates
+1	O full	97/100	111999919/400000000	one four-message block; all 4 coordinates
+1	E hard	49/50	2601/10000	one four-message block; hard B=2
+1	O hard	49/50	13/50	one four-message block; hard B=2
+1	E full	49/50	132647/500000	one four-message block; all 4 coordinates
+1	O full	49/50	6749999/25000000	one four-message block; all 4 coordinates
+1	E hard	99/100	10201/40000	one four-message block; hard B=2
+1	O hard	99/100	51/200	one four-message block; hard B=2
+1	E full	99/100	1030297/4000000	one four-message block; all 4 coordinates
+1	O full	99/100	103999999/400000000	one four-message block; all 4 coordinates
+1	E hard	1	1/4	one four-message block; hard B=2
+1	O hard	1	1/4	one four-message block; hard B=2
+1	E full	1	1/4	one four-message block; all 4 coordinates
+1	O full	1	1/4	one four-message block; all 4 coordinates
+2	M=4	0	-0.0	log2 upper bound, not exact finite optimum
+2	M=4	1	-0.0632482045601759	log2 upper bound, not exact finite optimum
+2	M=4	2	-0.1264964091203518	log2 upper bound, not exact finite optimum
+2	M=4	3	-0.1897446136805277	log2 upper bound, not exact finite optimum
+2	M=4	4	-0.2529928182407036	log2 upper bound, not exact finite optimum
+2	M=4	5	-0.31624102280087946	log2 upper bound, not exact finite optimum
+2	M=4	6	-0.3794892273610554	log2 upper bound, not exact finite optimum
+2	M=4	7	-0.4427374319212313	log2 upper bound, not exact finite optimum
+2	M=4	8	-0.5059856364814072	log2 upper bound, not exact finite optimum
+2	M=4	9	-0.569233841041583	log2 upper bound, not exact finite optimum
+2	M=4	10	-0.6324820456017589	log2 upper bound, not exact finite optimum
+2	M=4	11	-0.6957302501619348	log2 upper bound, not exact finite optimum
+2	M=4	12	-0.7589784547221108	log2 upper bound, not exact finite optimum
+2	M=4	13	-0.8222266592822867	log2 upper bound, not exact finite optimum
+2	M=4	14	-0.8854748638424625	log2 upper bound, not exact finite optimum
+2	M=4	15	-0.9487230684026384	log2 upper bound, not exact finite optimum
+2	M=4	16	-1.0119712729628143	log2 upper bound, not exact finite optimum
+2	M=4	17	-1.0752194775229902	log2 upper bound, not exact finite optimum
+2	M=4	18	-1.138467682083166	log2 upper bound, not exact finite optimum
+2	M=4	19	-1.201715886643342	log2 upper bound, not exact finite optimum
+2	M=4	20	-1.2649640912035178	log2 upper bound, not exact finite optimum
+2	M=4	21	-1.3282122957636937	log2 upper bound, not exact finite optimum
+2	M=4	22	-1.3914605003238696	log2 upper bound, not exact finite optimum
+2	M=4	23	-1.4547087048840455	log2 upper bound, not exact finite optimum
+2	M=4	24	-1.5179569094442216	log2 upper bound, not exact finite optimum
+2	M=4	25	-1.5812051140043974	log2 upper bound, not exact finite optimum
+2	M=4	26	-1.6444533185645733	log2 upper bound, not exact finite optimum
+2	M=4	27	-1.7077015231247492	log2 upper bound, not exact finite optimum
+2	M=4	28	-1.770949727684925	log2 upper bound, not exact finite optimum
+2	M=4	29	-1.834197932245101	log2 upper bound, not exact finite optimum
+2	M=4	30	-1.8974461368052769	log2 upper bound, not exact finite optimum
+2	M=4	31	-1.9606943413654527	log2 upper bound, not exact finite optimum
+2	M=4	32	-2.0239425459256286	log2 upper bound, not exact finite optimum
+2	M=4	33	-2.0871907504858047	log2 upper bound, not exact finite optimum
+2	M=4	34	-2.1504389550459804	log2 upper bound, not exact finite optimum
+2	M=4	35	-2.2136871596061565	log2 upper bound, not exact finite optimum
+2	M=4	36	-2.276935364166332	log2 upper bound, not exact finite optimum
+2	M=4	37	-2.3401835687265082	log2 upper bound, not exact finite optimum
+2	M=4	38	-2.403431773286684	log2 upper bound, not exact finite optimum
+2	M=4	39	-2.46667997784686	log2 upper bound, not exact finite optimum
+2	M=4	40	-2.5299281824070357	log2 upper bound, not exact finite optimum
+2	M=4	41	-2.5931763869672118	log2 upper bound, not exact finite optimum
+2	M=4	42	-2.6564245915273874	log2 upper bound, not exact finite optimum
+2	M=4	43	-2.7196727960875635	log2 upper bound, not exact finite optimum
+2	M=4	44	-2.782921000647739	log2 upper bound, not exact finite optimum
+2	M=4	45	-2.8461692052079153	log2 upper bound, not exact finite optimum
+2	M=4	46	-2.909417409768091	log2 upper bound, not exact finite optimum
+2	M=4	47	-2.972665614328267	log2 upper bound, not exact finite optimum
+2	M=4	48	-3.035913818888443	log2 upper bound, not exact finite optimum
+2	M=4	49	-3.099162023448619	log2 upper bound, not exact finite optimum
+2	M=4	50	-3.162410228008795	log2 upper bound, not exact finite optimum
+2	M=4	51	-3.2256584325689706	log2 upper bound, not exact finite optimum
+2	M=4	52	-3.2889066371291467	log2 upper bound, not exact finite optimum
+2	M=4	53	-3.3521548416893223	log2 upper bound, not exact finite optimum
+2	M=4	54	-3.4154030462494984	log2 upper bound, not exact finite optimum
+2	M=4	55	-3.478651250809674	log2 upper bound, not exact finite optimum
+2	M=4	56	-3.54189945536985	log2 upper bound, not exact finite optimum
+2	M=4	57	-3.605147659930026	log2 upper bound, not exact finite optimum
+2	M=4	58	-3.668395864490202	log2 upper bound, not exact finite optimum
+2	M=4	59	-3.7316440690503776	log2 upper bound, not exact finite optimum
+2	M=4	60	-3.7948922736105537	log2 upper bound, not exact finite optimum
+2	M=4	61	-3.8581404781707294	log2 upper bound, not exact finite optimum
+2	M=4	62	-3.9213886827309055	log2 upper bound, not exact finite optimum
+2	M=4	63	-3.984636887291081	log2 upper bound, not exact finite optimum
+2	M=4	64	-4.047885091851257	log2 upper bound, not exact finite optimum
+2	M=4	65	-4.111133296411433	log2 upper bound, not exact finite optimum
+2	M=4	66	-4.174381500971609	log2 upper bound, not exact finite optimum
+2	M=4	67	-4.237629705531785	log2 upper bound, not exact finite optimum
+2	M=4	68	-4.300877910091961	log2 upper bound, not exact finite optimum
+2	M=4	69	-4.364126114652136	log2 upper bound, not exact finite optimum
+2	M=4	70	-4.427374319212313	log2 upper bound, not exact finite optimum
+2	M=4	71	-4.490622523772489	log2 upper bound, not exact finite optimum
+2	M=4	72	-4.553870728332664	log2 upper bound, not exact finite optimum
+2	M=4	73	-4.61711893289284	log2 upper bound, not exact finite optimum
+2	M=4	74	-4.6803671374530165	log2 upper bound, not exact finite optimum
+2	M=4	75	-4.743615342013192	log2 upper bound, not exact finite optimum
+2	M=4	76	-4.806863546573368	log2 upper bound, not exact finite optimum
+2	M=4	77	-4.870111751133543	log2 upper bound, not exact finite optimum
+2	M=4	78	-4.93335995569372	log2 upper bound, not exact finite optimum
+2	M=4	79	-4.996608160253896	log2 upper bound, not exact finite optimum
+2	M=4	80	-5.059856364814071	log2 upper bound, not exact finite optimum
+2	M=4	81	-5.123104569374248	log2 upper bound, not exact finite optimum
+2	M=4	82	-5.1863527739344235	log2 upper bound, not exact finite optimum
+2	M=4	83	-5.249600978494599	log2 upper bound, not exact finite optimum
+2	M=4	84	-5.312849183054775	log2 upper bound, not exact finite optimum
+2	M=4	85	-5.376097387614951	log2 upper bound, not exact finite optimum
+2	M=4	86	-5.439345592175127	log2 upper bound, not exact finite optimum
+2	M=4	87	-5.502593796735303	log2 upper bound, not exact finite optimum
+2	M=4	88	-5.565842001295478	log2 upper bound, not exact finite optimum
+2	M=4	89	-5.629090205855655	log2 upper bound, not exact finite optimum
+2	M=4	90	-5.6923384104158306	log2 upper bound, not exact finite optimum
+2	M=4	91	-5.755586614976006	log2 upper bound, not exact finite optimum
+2	M=4	92	-5.818834819536182	log2 upper bound, not exact finite optimum
+2	M=4	93	-5.882083024096358	log2 upper bound, not exact finite optimum
+2	M=4	94	-5.945331228656534	log2 upper bound, not exact finite optimum
+2	M=4	95	-6.00857943321671	log2 upper bound, not exact finite optimum
+2	M=4	96	-6.071827637776886	log2 upper bound, not exact finite optimum
+2	M=4	97	-6.135075842337062	log2 upper bound, not exact finite optimum
+2	M=4	98	-6.198324046897238	log2 upper bound, not exact finite optimum
+2	M=4	99	-6.261572251457413	log2 upper bound, not exact finite optimum
+2	M=4	100	-6.32482045601759	log2 upper bound, not exact finite optimum
+2	M=4	101	-6.3880686605777655	log2 upper bound, not exact finite optimum
+2	M=4	102	-6.451316865137941	log2 upper bound, not exact finite optimum
+2	M=4	103	-6.514565069698117	log2 upper bound, not exact finite optimum
+2	M=4	104	-6.577813274258293	log2 upper bound, not exact finite optimum
+2	M=4	105	-6.641061478818469	log2 upper bound, not exact finite optimum
+2	M=4	106	-6.704309683378645	log2 upper bound, not exact finite optimum
+2	M=4	107	-6.76755788793882	log2 upper bound, not exact finite optimum
+2	M=4	108	-6.830806092498997	log2 upper bound, not exact finite optimum
+2	M=4	109	-6.8940542970591725	log2 upper bound, not exact finite optimum
+2	M=4	110	-6.957302501619348	log2 upper bound, not exact finite optimum
+2	M=4	111	-7.020550706179524	log2 upper bound, not exact finite optimum
+2	M=4	112	-7.0837989107397	log2 upper bound, not exact finite optimum
+2	M=4	113	-7.147047115299876	log2 upper bound, not exact finite optimum
+2	M=4	114	-7.210295319860052	log2 upper bound, not exact finite optimum
+2	M=4	115	-7.273543524420228	log2 upper bound, not exact finite optimum
+2	M=4	116	-7.336791728980404	log2 upper bound, not exact finite optimum
+2	M=4	117	-7.4000399335405795	log2 upper bound, not exact finite optimum
+2	M=4	118	-7.463288138100755	log2 upper bound, not exact finite optimum
+2	M=4	119	-7.526536342660932	log2 upper bound, not exact finite optimum
+2	M=4	120	-7.589784547221107	log2 upper bound, not exact finite optimum
+2	M=4	121	-7.653032751781283	log2 upper bound, not exact finite optimum
+2	M=4	122	-7.716280956341459	log2 upper bound, not exact finite optimum
+2	M=4	123	-7.779529160901635	log2 upper bound, not exact finite optimum
+2	M=4	124	-7.842777365461811	log2 upper bound, not exact finite optimum
+2	M=4	125	-7.906025570021987	log2 upper bound, not exact finite optimum
+2	M=4	126	-7.969273774582162	log2 upper bound, not exact finite optimum
+2	M=4	127	-8.032521979142338	log2 upper bound, not exact finite optimum
+2	M=4	128	-8.095770183702514	log2 upper bound, not exact finite optimum
+2	M=8	0	-0.0	log2 upper bound, not exact finite optimum
+2	M=8	1	-0.031277527384490224	log2 upper bound, not exact finite optimum
+2	M=8	2	-0.06255505476898045	log2 upper bound, not exact finite optimum
+2	M=8	3	-0.09383258215347068	log2 upper bound, not exact finite optimum
+2	M=8	4	-0.1251101095379609	log2 upper bound, not exact finite optimum
+2	M=8	5	-0.1563876369224511	log2 upper bound, not exact finite optimum
+2	M=8	6	-0.18766516430694136	log2 upper bound, not exact finite optimum
+2	M=8	7	-0.21894269169143157	log2 upper bound, not exact finite optimum
+2	M=8	8	-0.2502202190759218	log2 upper bound, not exact finite optimum
+2	M=8	9	-0.28149774646041203	log2 upper bound, not exact finite optimum
+2	M=8	10	-0.3127752738449022	log2 upper bound, not exact finite optimum
+2	M=8	11	-0.34405280122939247	log2 upper bound, not exact finite optimum
+2	M=8	12	-0.3753303286138827	log2 upper bound, not exact finite optimum
+2	M=8	13	-0.4066078559983729	log2 upper bound, not exact finite optimum
+2	M=8	14	-0.43788538338286315	log2 upper bound, not exact finite optimum
+2	M=8	15	-0.46916291076735334	log2 upper bound, not exact finite optimum
+2	M=8	16	-0.5004404381518436	log2 upper bound, not exact finite optimum
+2	M=8	17	-0.5317179655363338	log2 upper bound, not exact finite optimum
+2	M=8	18	-0.5629954929208241	log2 upper bound, not exact finite optimum
+2	M=8	19	-0.5942730203053143	log2 upper bound, not exact finite optimum
+2	M=8	20	-0.6255505476898044	log2 upper bound, not exact finite optimum
+2	M=8	21	-0.6568280750742947	log2 upper bound, not exact finite optimum
+2	M=8	22	-0.6881056024587849	log2 upper bound, not exact finite optimum
+2	M=8	23	-0.7193831298432751	log2 upper bound, not exact finite optimum
+2	M=8	24	-0.7506606572277654	log2 upper bound, not exact finite optimum
+2	M=8	25	-0.7819381846122556	log2 upper bound, not exact finite optimum
+2	M=8	26	-0.8132157119967458	log2 upper bound, not exact finite optimum
+2	M=8	27	-0.844493239381236	log2 upper bound, not exact finite optimum
+2	M=8	28	-0.8757707667657263	log2 upper bound, not exact finite optimum
+2	M=8	29	-0.9070482941502165	log2 upper bound, not exact finite optimum
+2	M=8	30	-0.9383258215347067	log2 upper bound, not exact finite optimum
+2	M=8	31	-0.969603348919197	log2 upper bound, not exact finite optimum
+2	M=8	32	-1.0008808763036872	log2 upper bound, not exact finite optimum
+2	M=8	33	-1.0321584036881775	log2 upper bound, not exact finite optimum
+2	M=8	34	-1.0634359310726675	log2 upper bound, not exact finite optimum
+2	M=8	35	-1.0947134584571578	log2 upper bound, not exact finite optimum
+2	M=8	36	-1.1259909858416481	log2 upper bound, not exact finite optimum
+2	M=8	37	-1.1572685132261382	log2 upper bound, not exact finite optimum
+2	M=8	38	-1.1885460406106285	log2 upper bound, not exact finite optimum
+2	M=8	39	-1.2198235679951188	log2 upper bound, not exact finite optimum
+2	M=8	40	-1.251101095379609	log2 upper bound, not exact finite optimum
+2	M=8	41	-1.2823786227640992	log2 upper bound, not exact finite optimum
+2	M=8	42	-1.3136561501485895	log2 upper bound, not exact finite optimum
+2	M=8	43	-1.3449336775330796	log2 upper bound, not exact finite optimum
+2	M=8	44	-1.3762112049175699	log2 upper bound, not exact finite optimum
+2	M=8	45	-1.4074887323020602	log2 upper bound, not exact finite optimum
+2	M=8	46	-1.4387662596865503	log2 upper bound, not exact finite optimum
+2	M=8	47	-1.4700437870710406	log2 upper bound, not exact finite optimum
+2	M=8	48	-1.5013213144555309	log2 upper bound, not exact finite optimum
+2	M=8	49	-1.532598841840021	log2 upper bound, not exact finite optimum
+2	M=8	50	-1.5638763692245112	log2 upper bound, not exact finite optimum
+2	M=8	51	-1.5951538966090013	log2 upper bound, not exact finite optimum
+2	M=8	52	-1.6264314239934916	log2 upper bound, not exact finite optimum
+2	M=8	53	-1.657708951377982	log2 upper bound, not exact finite optimum
+2	M=8	54	-1.688986478762472	log2 upper bound, not exact finite optimum
+2	M=8	55	-1.7202640061469623	log2 upper bound, not exact finite optimum
+2	M=8	56	-1.7515415335314526	log2 upper bound, not exact finite optimum
+2	M=8	57	-1.7828190609159427	log2 upper bound, not exact finite optimum
+2	M=8	58	-1.814096588300433	log2 upper bound, not exact finite optimum
+2	M=8	59	-1.8453741156849233	log2 upper bound, not exact finite optimum
+2	M=8	60	-1.8766516430694133	log2 upper bound, not exact finite optimum
+2	M=8	61	-1.9079291704539036	log2 upper bound, not exact finite optimum
+2	M=8	62	-1.939206697838394	log2 upper bound, not exact finite optimum
+2	M=8	63	-1.970484225222884	log2 upper bound, not exact finite optimum
+2	M=8	64	-2.0017617526073743	log2 upper bound, not exact finite optimum
+2	M=8	65	-2.0330392799918644	log2 upper bound, not exact finite optimum
+2	M=8	66	-2.064316807376355	log2 upper bound, not exact finite optimum
+2	M=8	67	-2.095594334760845	log2 upper bound, not exact finite optimum
+2	M=8	68	-2.126871862145335	log2 upper bound, not exact finite optimum
+2	M=8	69	-2.1581493895298256	log2 upper bound, not exact finite optimum
+2	M=8	70	-2.1894269169143157	log2 upper bound, not exact finite optimum
+2	M=8	71	-2.2207044442988058	log2 upper bound, not exact finite optimum
+2	M=8	72	-2.2519819716832963	log2 upper bound, not exact finite optimum
+2	M=8	73	-2.2832594990677864	log2 upper bound, not exact finite optimum
+2	M=8	74	-2.3145370264522764	log2 upper bound, not exact finite optimum
+2	M=8	75	-2.345814553836767	log2 upper bound, not exact finite optimum
+2	M=8	76	-2.377092081221257	log2 upper bound, not exact finite optimum
+2	M=8	77	-2.408369608605747	log2 upper bound, not exact finite optimum
+2	M=8	78	-2.4396471359902376	log2 upper bound, not exact finite optimum
+2	M=8	79	-2.4709246633747277	log2 upper bound, not exact finite optimum
+2	M=8	80	-2.502202190759218	log2 upper bound, not exact finite optimum
+2	M=8	81	-2.5334797181437083	log2 upper bound, not exact finite optimum
+2	M=8	82	-2.5647572455281984	log2 upper bound, not exact finite optimum
+2	M=8	83	-2.5960347729126885	log2 upper bound, not exact finite optimum
+2	M=8	84	-2.627312300297179	log2 upper bound, not exact finite optimum
+2	M=8	85	-2.658589827681669	log2 upper bound, not exact finite optimum
+2	M=8	86	-2.689867355066159	log2 upper bound, not exact finite optimum
+2	M=8	87	-2.7211448824506497	log2 upper bound, not exact finite optimum
+2	M=8	88	-2.7524224098351397	log2 upper bound, not exact finite optimum
+2	M=8	89	-2.78369993721963	log2 upper bound, not exact finite optimum
+2	M=8	90	-2.8149774646041203	log2 upper bound, not exact finite optimum
+2	M=8	91	-2.8462549919886104	log2 upper bound, not exact finite optimum
+2	M=8	92	-2.8775325193731005	log2 upper bound, not exact finite optimum
+2	M=8	93	-2.908810046757591	log2 upper bound, not exact finite optimum
+2	M=8	94	-2.940087574142081	log2 upper bound, not exact finite optimum
+2	M=8	95	-2.971365101526571	log2 upper bound, not exact finite optimum
+2	M=8	96	-3.0026426289110617	log2 upper bound, not exact finite optimum
+2	M=8	97	-3.033920156295552	log2 upper bound, not exact finite optimum
+2	M=8	98	-3.065197683680042	log2 upper bound, not exact finite optimum
+2	M=8	99	-3.096475211064532	log2 upper bound, not exact finite optimum
+2	M=8	100	-3.1277527384490225	log2 upper bound, not exact finite optimum
+2	M=8	101	-3.1590302658335125	log2 upper bound, not exact finite optimum
+2	M=8	102	-3.1903077932180026	log2 upper bound, not exact finite optimum
+2	M=8	103	-3.221585320602493	log2 upper bound, not exact finite optimum
+2	M=8	104	-3.252862847986983	log2 upper bound, not exact finite optimum
+2	M=8	105	-3.2841403753714733	log2 upper bound, not exact finite optimum
+2	M=8	106	-3.315417902755964	log2 upper bound, not exact finite optimum
+2	M=8	107	-3.346695430140454	log2 upper bound, not exact finite optimum
+2	M=8	108	-3.377972957524944	log2 upper bound, not exact finite optimum
+2	M=8	109	-3.4092504849094345	log2 upper bound, not exact finite optimum
+2	M=8	110	-3.4405280122939246	log2 upper bound, not exact finite optimum
+2	M=8	111	-3.4718055396784147	log2 upper bound, not exact finite optimum
+2	M=8	112	-3.503083067062905	log2 upper bound, not exact finite optimum
+2	M=8	113	-3.5343605944473953	log2 upper bound, not exact finite optimum
+2	M=8	114	-3.5656381218318853	log2 upper bound, not exact finite optimum
+2	M=8	115	-3.596915649216376	log2 upper bound, not exact finite optimum
+2	M=8	116	-3.628193176600866	log2 upper bound, not exact finite optimum
+2	M=8	117	-3.659470703985356	log2 upper bound, not exact finite optimum
+2	M=8	118	-3.6907482313698465	log2 upper bound, not exact finite optimum
+2	M=8	119	-3.7220257587543366	log2 upper bound, not exact finite optimum
+2	M=8	120	-3.7533032861388267	log2 upper bound, not exact finite optimum
+2	M=8	121	-3.784580813523317	log2 upper bound, not exact finite optimum
+2	M=8	122	-3.8158583409078073	log2 upper bound, not exact finite optimum
+2	M=8	123	-3.8471358682922974	log2 upper bound, not exact finite optimum
+2	M=8	124	-3.878413395676788	log2 upper bound, not exact finite optimum
+2	M=8	125	-3.909690923061278	log2 upper bound, not exact finite optimum
+2	M=8	126	-3.940968450445768	log2 upper bound, not exact finite optimum
+2	M=8	127	-3.9722459778302586	log2 upper bound, not exact finite optimum
+2	M=8	128	-4.003523505214749	log2 upper bound, not exact finite optimum
+2	M=16	0	-0.0	log2 upper bound, not exact finite optimum
+2	M=16	1	-0.015554003526954074	log2 upper bound, not exact finite optimum
+2	M=16	2	-0.03110800705390815	log2 upper bound, not exact finite optimum
+2	M=16	3	-0.04666201058086222	log2 upper bound, not exact finite optimum
+2	M=16	4	-0.0622160141078163	log2 upper bound, not exact finite optimum
+2	M=16	5	-0.07777001763477037	log2 upper bound, not exact finite optimum
+2	M=16	6	-0.09332402116172445	log2 upper bound, not exact finite optimum
+2	M=16	7	-0.10887802468867852	log2 upper bound, not exact finite optimum
+2	M=16	8	-0.1244320282156326	log2 upper bound, not exact finite optimum
+2	M=16	9	-0.13998603174258667	log2 upper bound, not exact finite optimum
+2	M=16	10	-0.15554003526954074	log2 upper bound, not exact finite optimum
+2	M=16	11	-0.17109403879649482	log2 upper bound, not exact finite optimum
+2	M=16	12	-0.1866480423234489	log2 upper bound, not exact finite optimum
+2	M=16	13	-0.20220204585040297	log2 upper bound, not exact finite optimum
+2	M=16	14	-0.21775604937735704	log2 upper bound, not exact finite optimum
+2	M=16	15	-0.23331005290431112	log2 upper bound, not exact finite optimum
+2	M=16	16	-0.2488640564312652	log2 upper bound, not exact finite optimum
+2	M=16	17	-0.26441805995821926	log2 upper bound, not exact finite optimum
+2	M=16	18	-0.27997206348517334	log2 upper bound, not exact finite optimum
+2	M=16	19	-0.2955260670121274	log2 upper bound, not exact finite optimum
+2	M=16	20	-0.3110800705390815	log2 upper bound, not exact finite optimum
+2	M=16	21	-0.32663407406603556	log2 upper bound, not exact finite optimum
+2	M=16	22	-0.34218807759298964	log2 upper bound, not exact finite optimum
+2	M=16	23	-0.3577420811199437	log2 upper bound, not exact finite optimum
+2	M=16	24	-0.3732960846468978	log2 upper bound, not exact finite optimum
+2	M=16	25	-0.38885008817385186	log2 upper bound, not exact finite optimum
+2	M=16	26	-0.40440409170080593	log2 upper bound, not exact finite optimum
+2	M=16	27	-0.41995809522776	log2 upper bound, not exact finite optimum
+2	M=16	28	-0.4355120987547141	log2 upper bound, not exact finite optimum
+2	M=16	29	-0.45106610228166816	log2 upper bound, not exact finite optimum
+2	M=16	30	-0.46662010580862223	log2 upper bound, not exact finite optimum
+2	M=16	31	-0.4821741093355763	log2 upper bound, not exact finite optimum
+2	M=16	32	-0.4977281128625304	log2 upper bound, not exact finite optimum
+2	M=16	33	-0.5132821163894845	log2 upper bound, not exact finite optimum
+2	M=16	34	-0.5288361199164385	log2 upper bound, not exact finite optimum
+2	M=16	35	-0.5443901234433925	log2 upper bound, not exact finite optimum
+2	M=16	36	-0.5599441269703467	log2 upper bound, not exact finite optimum
+2	M=16	37	-0.5754981304973008	log2 upper bound, not exact finite optimum
+2	M=16	38	-0.5910521340242548	log2 upper bound, not exact finite optimum
+2	M=16	39	-0.6066061375512088	log2 upper bound, not exact finite optimum
+2	M=16	40	-0.622160141078163	log2 upper bound, not exact finite optimum
+2	M=16	41	-0.6377141446051171	log2 upper bound, not exact finite optimum
+2	M=16	42	-0.6532681481320711	log2 upper bound, not exact finite optimum
+2	M=16	43	-0.6688221516590251	log2 upper bound, not exact finite optimum
+2	M=16	44	-0.6843761551859793	log2 upper bound, not exact finite optimum
+2	M=16	45	-0.6999301587129334	log2 upper bound, not exact finite optimum
+2	M=16	46	-0.7154841622398874	log2 upper bound, not exact finite optimum
+2	M=16	47	-0.7310381657668414	log2 upper bound, not exact finite optimum
+2	M=16	48	-0.7465921692937956	log2 upper bound, not exact finite optimum
+2	M=16	49	-0.7621461728207497	log2 upper bound, not exact finite optimum
+2	M=16	50	-0.7777001763477037	log2 upper bound, not exact finite optimum
+2	M=16	51	-0.7932541798746577	log2 upper bound, not exact finite optimum
+2	M=16	52	-0.8088081834016119	log2 upper bound, not exact finite optimum
+2	M=16	53	-0.824362186928566	log2 upper bound, not exact finite optimum
+2	M=16	54	-0.83991619045552	log2 upper bound, not exact finite optimum
+2	M=16	55	-0.855470193982474	log2 upper bound, not exact finite optimum
+2	M=16	56	-0.8710241975094282	log2 upper bound, not exact finite optimum
+2	M=16	57	-0.8865782010363823	log2 upper bound, not exact finite optimum
+2	M=16	58	-0.9021322045633363	log2 upper bound, not exact finite optimum
+2	M=16	59	-0.9176862080902903	log2 upper bound, not exact finite optimum
+2	M=16	60	-0.9332402116172445	log2 upper bound, not exact finite optimum
+2	M=16	61	-0.9487942151441986	log2 upper bound, not exact finite optimum
+2	M=16	62	-0.9643482186711526	log2 upper bound, not exact finite optimum
+2	M=16	63	-0.9799022221981066	log2 upper bound, not exact finite optimum
+2	M=16	64	-0.9954562257250608	log2 upper bound, not exact finite optimum
+2	M=16	65	-1.011010229252015	log2 upper bound, not exact finite optimum
+2	M=16	66	-1.026564232778969	log2 upper bound, not exact finite optimum
+2	M=16	67	-1.042118236305923	log2 upper bound, not exact finite optimum
+2	M=16	68	-1.057672239832877	log2 upper bound, not exact finite optimum
+2	M=16	69	-1.0732262433598312	log2 upper bound, not exact finite optimum
+2	M=16	70	-1.088780246886785	log2 upper bound, not exact finite optimum
+2	M=16	71	-1.1043342504137392	log2 upper bound, not exact finite optimum
+2	M=16	72	-1.1198882539406934	log2 upper bound, not exact finite optimum
+2	M=16	73	-1.1354422574676475	log2 upper bound, not exact finite optimum
+2	M=16	74	-1.1509962609946016	log2 upper bound, not exact finite optimum
+2	M=16	75	-1.1665502645215555	log2 upper bound, not exact finite optimum
+2	M=16	76	-1.1821042680485097	log2 upper bound, not exact finite optimum
+2	M=16	77	-1.1976582715754638	log2 upper bound, not exact finite optimum
+2	M=16	78	-1.2132122751024177	log2 upper bound, not exact finite optimum
+2	M=16	79	-1.2287662786293718	log2 upper bound, not exact finite optimum
+2	M=16	80	-1.244320282156326	log2 upper bound, not exact finite optimum
+2	M=16	81	-1.25987428568328	log2 upper bound, not exact finite optimum
+2	M=16	82	-1.2754282892102342	log2 upper bound, not exact finite optimum
+2	M=16	83	-1.2909822927371881	log2 upper bound, not exact finite optimum
+2	M=16	84	-1.3065362962641422	log2 upper bound, not exact finite optimum
+2	M=16	85	-1.3220902997910964	log2 upper bound, not exact finite optimum
+2	M=16	86	-1.3376443033180503	log2 upper bound, not exact finite optimum
+2	M=16	87	-1.3531983068450044	log2 upper bound, not exact finite optimum
+2	M=16	88	-1.3687523103719585	log2 upper bound, not exact finite optimum
+2	M=16	89	-1.3843063138989127	log2 upper bound, not exact finite optimum
+2	M=16	90	-1.3998603174258668	log2 upper bound, not exact finite optimum
+2	M=16	91	-1.4154143209528207	log2 upper bound, not exact finite optimum
+2	M=16	92	-1.4309683244797748	log2 upper bound, not exact finite optimum
+2	M=16	93	-1.446522328006729	log2 upper bound, not exact finite optimum
+2	M=16	94	-1.4620763315336829	log2 upper bound, not exact finite optimum
+2	M=16	95	-1.477630335060637	log2 upper bound, not exact finite optimum
+2	M=16	96	-1.4931843385875911	log2 upper bound, not exact finite optimum
+2	M=16	97	-1.5087383421145453	log2 upper bound, not exact finite optimum
+2	M=16	98	-1.5242923456414994	log2 upper bound, not exact finite optimum
+2	M=16	99	-1.5398463491684533	log2 upper bound, not exact finite optimum
+2	M=16	100	-1.5554003526954074	log2 upper bound, not exact finite optimum
+2	M=16	101	-1.5709543562223616	log2 upper bound, not exact finite optimum
+2	M=16	102	-1.5865083597493155	log2 upper bound, not exact finite optimum
+2	M=16	103	-1.6020623632762696	log2 upper bound, not exact finite optimum
+2	M=16	104	-1.6176163668032237	log2 upper bound, not exact finite optimum
+2	M=16	105	-1.6331703703301779	log2 upper bound, not exact finite optimum
+2	M=16	106	-1.648724373857132	log2 upper bound, not exact finite optimum
+2	M=16	107	-1.664278377384086	log2 upper bound, not exact finite optimum
+2	M=16	108	-1.67983238091104	log2 upper bound, not exact finite optimum
+2	M=16	109	-1.6953863844379942	log2 upper bound, not exact finite optimum
+2	M=16	110	-1.710940387964948	log2 upper bound, not exact finite optimum
+2	M=16	111	-1.7264943914919022	log2 upper bound, not exact finite optimum
+2	M=16	112	-1.7420483950188563	log2 upper bound, not exact finite optimum
+2	M=16	113	-1.7576023985458105	log2 upper bound, not exact finite optimum
+2	M=16	114	-1.7731564020727646	log2 upper bound, not exact finite optimum
+2	M=16	115	-1.7887104055997185	log2 upper bound, not exact finite optimum
+2	M=16	116	-1.8042644091266726	log2 upper bound, not exact finite optimum
+2	M=16	117	-1.8198184126536268	log2 upper bound, not exact finite optimum
+2	M=16	118	-1.8353724161805807	log2 upper bound, not exact finite optimum
+2	M=16	119	-1.8509264197075348	log2 upper bound, not exact finite optimum
+2	M=16	120	-1.866480423234489	log2 upper bound, not exact finite optimum
+2	M=16	121	-1.882034426761443	log2 upper bound, not exact finite optimum
+2	M=16	122	-1.8975884302883972	log2 upper bound, not exact finite optimum
+2	M=16	123	-1.913142433815351	log2 upper bound, not exact finite optimum
+2	M=16	124	-1.9286964373423052	log2 upper bound, not exact finite optimum
+2	M=16	125	-1.9442504408692594	log2 upper bound, not exact finite optimum
+2	M=16	126	-1.9598044443962133	log2 upper bound, not exact finite optimum
+2	M=16	127	-1.9753584479231674	log2 upper bound, not exact finite optimum
+2	M=16	128	-1.9909124514501215	log2 upper bound, not exact finite optimum
+3	local	D6F0R0	0	exact global minus comparator, percentage points
+3	mixed local	D6F0R0	0	exact global minus comparator, percentage points
+3	threshold	D6F0R0	0	exact global minus comparator, percentage points
+3	uniform MAP	D6F0R0	0	exact global minus comparator, percentage points
+3	genie	D6F0R0	0	exact global minus comparator, percentage points
+3	local	D6F0R1	0	exact global minus comparator, percentage points
+3	mixed local	D6F0R1	0	exact global minus comparator, percentage points
+3	threshold	D6F0R1	0	exact global minus comparator, percentage points
+3	uniform MAP	D6F0R1	0	exact global minus comparator, percentage points
+3	genie	D6F0R1	0	exact global minus comparator, percentage points
+3	local	D6F0R2	0	exact global minus comparator, percentage points
+3	mixed local	D6F0R2	0	exact global minus comparator, percentage points
+3	threshold	D6F0R2	0	exact global minus comparator, percentage points
+3	uniform MAP	D6F0R2	0	exact global minus comparator, percentage points
+3	genie	D6F0R2	0	exact global minus comparator, percentage points
+3	local	D6F1R0	0	exact global minus comparator, percentage points
+3	mixed local	D6F1R0	0	exact global minus comparator, percentage points
+3	threshold	D6F1R0	0	exact global minus comparator, percentage points
+3	uniform MAP	D6F1R0	0	exact global minus comparator, percentage points
+3	genie	D6F1R0	0	exact global minus comparator, percentage points
+3	local	D6F1R1	0	exact global minus comparator, percentage points
+3	mixed local	D6F1R1	0	exact global minus comparator, percentage points
+3	threshold	D6F1R1	0	exact global minus comparator, percentage points
+3	uniform MAP	D6F1R1	0	exact global minus comparator, percentage points
+3	genie	D6F1R1	0	exact global minus comparator, percentage points
+3	local	D6F1R2	0	exact global minus comparator, percentage points
+3	mixed local	D6F1R2	0	exact global minus comparator, percentage points
+3	threshold	D6F1R2	0	exact global minus comparator, percentage points
+3	uniform MAP	D6F1R2	0	exact global minus comparator, percentage points
+3	genie	D6F1R2	0	exact global minus comparator, percentage points
+3	local	D6F2R0	0	exact global minus comparator, percentage points
+3	mixed local	D6F2R0	0	exact global minus comparator, percentage points
+3	threshold	D6F2R0	0	exact global minus comparator, percentage points
+3	uniform MAP	D6F2R0	0	exact global minus comparator, percentage points
+3	genie	D6F2R0	0	exact global minus comparator, percentage points
+3	local	D6F2R1	0	exact global minus comparator, percentage points
+3	mixed local	D6F2R1	0	exact global minus comparator, percentage points
+3	threshold	D6F2R1	0	exact global minus comparator, percentage points
+3	uniform MAP	D6F2R1	17982601203/5000000000	exact global minus comparator, percentage points
+3	genie	D6F2R1	0	exact global minus comparator, percentage points
+3	local	D6F2R2	51812236516427139836979/57907551194257812500000	exact global minus comparator, percentage points
+3	mixed local	D6F2R2	1587877819513176583959027799969953/4896233477657323942315440625000000	exact global minus comparator, percentage points
+3	threshold	D6F2R2	6328831272135803965737/926520819108125000000000	exact global minus comparator, percentage points
+3	uniform MAP	D6F2R2	26125390396782224380539/1853041638216250000000000	exact global minus comparator, percentage points
+3	genie	D6F2R2	-11654474162456861073387/370608327643250000000000	exact global minus comparator, percentage points
+3	local	D6F3R0	0	exact global minus comparator, percentage points
+3	mixed local	D6F3R0	0	exact global minus comparator, percentage points
+3	threshold	D6F3R0	0	exact global minus comparator, percentage points
+3	uniform MAP	D6F3R0	3440817/2500000	exact global minus comparator, percentage points
+3	genie	D6F3R0	0	exact global minus comparator, percentage points
+3	local	D6F3R1	0	exact global minus comparator, percentage points
+3	mixed local	D6F3R1	0	exact global minus comparator, percentage points
+3	threshold	D6F3R1	0	exact global minus comparator, percentage points
+3	uniform MAP	D6F3R1	0	exact global minus comparator, percentage points
+3	genie	D6F3R1	0	exact global minus comparator, percentage points
+3	local	D6F3R2	0	exact global minus comparator, percentage points
+3	mixed local	D6F3R2	0	exact global minus comparator, percentage points
+3	threshold	D6F3R2	0	exact global minus comparator, percentage points
+3	uniform MAP	D6F3R2	0	exact global minus comparator, percentage points
+3	genie	D6F3R2	0	exact global minus comparator, percentage points
+3	local	D8F0R0	0	exact global minus comparator, percentage points
+3	mixed local	D8F0R0	0	exact global minus comparator, percentage points
+3	threshold	D8F0R0	0	exact global minus comparator, percentage points
+3	uniform MAP	D8F0R0	0	exact global minus comparator, percentage points
+3	genie	D8F0R0	0	exact global minus comparator, percentage points
+3	local	D8F0R1	0	exact global minus comparator, percentage points
+3	mixed local	D8F0R1	0	exact global minus comparator, percentage points
+3	threshold	D8F0R1	0	exact global minus comparator, percentage points
+3	uniform MAP	D8F0R1	0	exact global minus comparator, percentage points
+3	genie	D8F0R1	0	exact global minus comparator, percentage points
+3	local	D8F0R2	0	exact global minus comparator, percentage points
+3	mixed local	D8F0R2	0	exact global minus comparator, percentage points
+3	threshold	D8F0R2	0	exact global minus comparator, percentage points
+3	uniform MAP	D8F0R2	0	exact global minus comparator, percentage points
+3	genie	D8F0R2	0	exact global minus comparator, percentage points
+3	local	D8F1R0	0	exact global minus comparator, percentage points
+3	mixed local	D8F1R0	0	exact global minus comparator, percentage points
+3	threshold	D8F1R0	0	exact global minus comparator, percentage points
+3	uniform MAP	D8F1R0	0	exact global minus comparator, percentage points
+3	genie	D8F1R0	0	exact global minus comparator, percentage points
+3	local	D8F1R1	0	exact global minus comparator, percentage points
+3	mixed local	D8F1R1	0	exact global minus comparator, percentage points
+3	threshold	D8F1R1	0	exact global minus comparator, percentage points
+3	uniform MAP	D8F1R1	0	exact global minus comparator, percentage points
+3	genie	D8F1R1	0	exact global minus comparator, percentage points
+3	local	D8F1R2	0	exact global minus comparator, percentage points
+3	mixed local	D8F1R2	0	exact global minus comparator, percentage points
+3	threshold	D8F1R2	0	exact global minus comparator, percentage points
+3	uniform MAP	D8F1R2	0	exact global minus comparator, percentage points
+3	genie	D8F1R2	0	exact global minus comparator, percentage points
+3	local	D8F2R0	0	exact global minus comparator, percentage points
+3	mixed local	D8F2R0	0	exact global minus comparator, percentage points
+3	threshold	D8F2R0	0	exact global minus comparator, percentage points
+3	uniform MAP	D8F2R0	0	exact global minus comparator, percentage points
+3	genie	D8F2R0	0	exact global minus comparator, percentage points
+3	local	D8F2R1	8934801876645631056567/31872377104000000000000	exact global minus comparator, percentage points
+3	mixed local	D8F2R1	740566245092237273483828245967811/17748704795849850997205200000000000	exact global minus comparator, percentage points
+3	threshold	D8F2R1	37307277152885556868569/159361885520000000000000	exact global minus comparator, percentage points
+3	uniform MAP	D8F2R1	37375830527965735462629/159361885520000000000000	exact global minus comparator, percentage points
+3	genie	D8F2R1	-119038211834368462301799/159361885520000000000000	exact global minus comparator, percentage points
+3	local	D8F2R2	0	exact global minus comparator, percentage points
+3	mixed local	D8F2R2	0	exact global minus comparator, percentage points
+3	threshold	D8F2R2	0	exact global minus comparator, percentage points
+3	uniform MAP	D8F2R2	359513716011993/1250000000000000	exact global minus comparator, percentage points
+3	genie	D8F2R2	0	exact global minus comparator, percentage points
+3	local	D8F3R0	0	exact global minus comparator, percentage points
+3	mixed local	D8F3R0	0	exact global minus comparator, percentage points
+3	threshold	D8F3R0	0	exact global minus comparator, percentage points
+3	uniform MAP	D8F3R0	0	exact global minus comparator, percentage points
+3	genie	D8F3R0	0	exact global minus comparator, percentage points
+3	local	D8F3R1	0	exact global minus comparator, percentage points
+3	mixed local	D8F3R1	0	exact global minus comparator, percentage points
+3	threshold	D8F3R1	0	exact global minus comparator, percentage points
+3	uniform MAP	D8F3R1	0	exact global minus comparator, percentage points
+3	genie	D8F3R1	0	exact global minus comparator, percentage points
+3	local	D8F3R2	206873785514913507/24019070000000000	exact global minus comparator, percentage points
+3	mixed local	D8F3R2	6036274971521946045493/1775225444630000000000	exact global minus comparator, percentage points
+3	threshold	D8F3R2	16964783831985269/24019070000000000	exact global minus comparator, percentage points
+3	uniform MAP	D8F3R2	87644707394117677/120095350000000000	exact global minus comparator, percentage points
+3	genie	D8F3R2	-18100313324580711/24019070000000000	exact global minus comparator, percentage points
+3	local	D12F0R0	0	exact global minus comparator, percentage points
+3	mixed local	D12F0R0	0	exact global minus comparator, percentage points
+3	threshold	D12F0R0	0	exact global minus comparator, percentage points
+3	uniform MAP	D12F0R0	0	exact global minus comparator, percentage points
+3	genie	D12F0R0	0	exact global minus comparator, percentage points
+3	local	D12F0R1	0	exact global minus comparator, percentage points
+3	mixed local	D12F0R1	0	exact global minus comparator, percentage points
+3	threshold	D12F0R1	0	exact global minus comparator, percentage points
+3	uniform MAP	D12F0R1	0	exact global minus comparator, percentage points
+3	genie	D12F0R1	0	exact global minus comparator, percentage points
+3	local	D12F0R2	0	exact global minus comparator, percentage points
+3	mixed local	D12F0R2	0	exact global minus comparator, percentage points
+3	threshold	D12F0R2	0	exact global minus comparator, percentage points
+3	uniform MAP	D12F0R2	0	exact global minus comparator, percentage points
+3	genie	D12F0R2	0	exact global minus comparator, percentage points
+3	local	D12F1R0	0	exact global minus comparator, percentage points
+3	mixed local	D12F1R0	0	exact global minus comparator, percentage points
+3	threshold	D12F1R0	0	exact global minus comparator, percentage points
+3	uniform MAP	D12F1R0	0	exact global minus comparator, percentage points
+3	genie	D12F1R0	0	exact global minus comparator, percentage points
+3	local	D12F1R1	0	exact global minus comparator, percentage points
+3	mixed local	D12F1R1	0	exact global minus comparator, percentage points
+3	threshold	D12F1R1	0	exact global minus comparator, percentage points
+3	uniform MAP	D12F1R1	0	exact global minus comparator, percentage points
+3	genie	D12F1R1	0	exact global minus comparator, percentage points
+3	local	D12F1R2	0	exact global minus comparator, percentage points
+3	mixed local	D12F1R2	0	exact global minus comparator, percentage points
+3	threshold	D12F1R2	0	exact global minus comparator, percentage points
+3	uniform MAP	D12F1R2	0	exact global minus comparator, percentage points
+3	genie	D12F1R2	0	exact global minus comparator, percentage points
+3	local	D12F2R0	0	exact global minus comparator, percentage points
+3	mixed local	D12F2R0	0	exact global minus comparator, percentage points
+3	threshold	D12F2R0	0	exact global minus comparator, percentage points
+3	uniform MAP	D12F2R0	1559468325510237519/20000000000000000000	exact global minus comparator, percentage points
+3	genie	D12F2R0	0	exact global minus comparator, percentage points
+3	local	D12F2R1	34504747423345052811/320000000000000000000	exact global minus comparator, percentage points
+3	mixed local	D12F2R1	103494733424718673340222959821723027/1662207557647564400000000000000000000	exact global minus comparator, percentage points
+3	threshold	D12F2R1	0	exact global minus comparator, percentage points
+3	uniform MAP	D12F2R1	67715667822181272933/200000000000000000000	exact global minus comparator, percentage points
+3	genie	D12F2R1	0	exact global minus comparator, percentage points
+3	local	D12F2R2	0	exact global minus comparator, percentage points
+3	mixed local	D12F2R2	0	exact global minus comparator, percentage points
+3	threshold	D12F2R2	0	exact global minus comparator, percentage points
+3	uniform MAP	D12F2R2	404125709048113437/1250000000000000000	exact global minus comparator, percentage points
+3	genie	D12F2R2	0	exact global minus comparator, percentage points
+3	local	D12F3R0	1094164057312055433531575799177/218093500000000000000000000000	exact global minus comparator, percentage points
+3	mixed local	D12F3R0	1569567238979138030560214294148476147/880740284753500000000000000000000000	exact global minus comparator, percentage points
+3	threshold	D12F3R0	1023386032143254052317037312893/872374000000000000000000000000	exact global minus comparator, percentage points
+3	uniform MAP	D12F3R0	289533576163672966566687985757/218093500000000000000000000000	exact global minus comparator, percentage points
+3	genie	D12F3R0	-108107433997642050725754260771/436187000000000000000000000000	exact global minus comparator, percentage points
+3	local	D12F3R1	216478958910128831952044781867/35983552360000000000000000000	exact global minus comparator, percentage points
+3	mixed local	D12F3R1	89568102211427065891254930866408103/36956331714500240000000000000000000	exact global minus comparator, percentage points
+3	threshold	D12F3R1	5384065418917809886542594511/8995888090000000000000000000	exact global minus comparator, percentage points
+3	uniform MAP	D12F3R1	1122863565227512626720438729/1799177618000000000000000000	exact global minus comparator, percentage points
+3	genie	D12F3R1	-1077183801125851970734872813/2248972022500000000000000000	exact global minus comparator, percentage points
+3	local	D12F3R2	6186954175308081133885771/635000000000000000000000	exact global minus comparator, percentage points
+3	mixed local	D12F3R2	1419652781723949099673739305141/238543147500000000000000000000	exact global minus comparator, percentage points
+3	threshold	D12F3R2	2083306639454193936161/3968750000000000000000	exact global minus comparator, percentage points
+3	uniform MAP	D12F3R2	3165231455821636611803363/5080000000000000000000000	exact global minus comparator, percentage points
+3	genie	D12F3R2	-186405141557707745010901/158750000000000000000000	exact global minus comparator, percentage points
+4	static layout	D6F0R0	0	optimum joint static minus fixed plan with exact decoder, pp
+4	static layout	D6F0R1	0	optimum joint static minus fixed plan with exact decoder, pp
+4	static layout	D6F0R2	0	optimum joint static minus fixed plan with exact decoder, pp
+4	static layout	D6F1R0	0	optimum joint static minus fixed plan with exact decoder, pp
+4	static layout	D6F1R1	0	optimum joint static minus fixed plan with exact decoder, pp
+4	static layout	D6F1R2	0	optimum joint static minus fixed plan with exact decoder, pp
+4	static layout	D6F2R0	0	optimum joint static minus fixed plan with exact decoder, pp
+4	static layout	D6F2R1	0	optimum joint static minus fixed plan with exact decoder, pp
+4	static layout	D6F2R2	13486805264254972436344410343154847/492987420674390897563340781250000000	optimum joint static minus fixed plan with exact decoder, pp
+4	static layout	D6F3R0	523156349853/16690625000	optimum joint static minus fixed plan with exact decoder, pp
+4	static layout	D6F3R1	348161/40000	optimum joint static minus fixed plan with exact decoder, pp
+4	static layout	D6F3R2	222701061/10000000	optimum joint static minus fixed plan with exact decoder, pp

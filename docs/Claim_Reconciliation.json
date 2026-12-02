@@ -1,0 +1,314 @@
+{
+  "status": "PASS",
+  "checks": {
+    "rate half extensions": {
+      "observed": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "expected": [
+        "1/2",
+        "1/2",
+        "1/2"
+      ]
+    },
+    "rate half dimensions": {
+      "observed": [
+        [
+          6,
+          3
+        ],
+        [
+          124,
+          62
+        ],
+        [
+          32762,
+          16381
+        ]
+      ],
+      "expected": [
+        [
+          6,
+          3
+        ],
+        [
+          124,
+          62
+        ],
+        [
+          32762,
+          16381
+        ]
+      ]
+    },
+    "recurrence and BEC figure checks": {
+      "observed": [
+        714,
+        404
+      ],
+      "expected": [
+        714,
+        404
+      ]
+    },
+    "ternary exact grid": {
+      "observed": [
+        441,
+        1764
+      ],
+      "expected": [
+        441,
+        1764
+      ]
+    },
+    "ternary regions": {
+      "observed": [
+        213,
+        186,
+        42
+      ],
+      "expected": [
+        213,
+        186,
+        42
+      ]
+    },
+    "one-block inverse values": {
+      "observed": [
+        [
+          "1/4",
+          "1/4"
+        ],
+        [
+          "3/8",
+          "3/8"
+        ],
+        [
+          "9/16",
+          "1/2"
+        ],
+        [
+          "23/32",
+          "5/8"
+        ],
+        [
+          "23/32",
+          "47/64"
+        ]
+      ],
+      "expected": [
+        [
+          "1/4",
+          "1/4"
+        ],
+        [
+          "3/8",
+          "3/8"
+        ],
+        [
+          "9/16",
+          "1/2"
+        ],
+        [
+          "23/32",
+          "5/8"
+        ],
+        [
+          "23/32",
+          "47/64"
+        ]
+      ]
+    },
+    "one-block inverse targets": {
+      "observed": [
+        {
+          "target": "11/20",
+          "E": 2,
+          "O": 3
+        },
+        {
+          "target": "73/100",
+          "E": null,
+          "O": 4
+        }
+      ],
+      "expected": [
+        {
+          "target": "11/20",
+          "E": 2,
+          "O": 3
+        },
+        {
+          "target": "73/100",
+          "E": null,
+          "O": 4
+        }
+      ]
+    },
+    "minimax population and corrections": {
+      "observed": [
+        36,
+        3,
+        8,
+        24,
+        12,
+        7,
+        5
+      ],
+      "expected": [
+        36,
+        3,
+        8,
+        24,
+        12,
+        7,
+        5
+      ]
+    },
+    "minimax comparison wins/ties": {
+      "observed": [
+        7,
+        29
+      ],
+      "expected": [
+        7,
+        29
+      ]
+    },
+    "minimax mean improvements rounded (pp)": {
+      "observed": [
+        0.9021,
+        0.0948
+      ],
+      "expected": [
+        0.9021,
+        0.0948
+      ]
+    },
+    "raw likelihood counts": {
+      "observed": [
+        79461,
+        5050512
+      ],
+      "expected": [
+        79461,
+        5050512
+      ]
+    },
+    "raw exact corrected values": {
+      "observed": [
+        "4301404245020726201/12009535000000000000",
+        "342817508512773859784697037547/1799177618000000000000000000000",
+        "1992804599432499409898410331402821/8067451696875000000000000000000000"
+      ],
+      "expected": [
+        "4301404245020726201/12009535000000000000",
+        "342817508512773859784697037547/1799177618000000000000000000000",
+        "1992804599432499409898410331402821/8067451696875000000000000000000000"
+      ]
+    },
+    "static design audit": {
+      "observed": [
+        12,
+        4,
+        7905,
+        7881,
+        24
+      ],
+      "expected": [
+        12,
+        4,
+        7905,
+        7881,
+        24
+      ]
+    },
+    "static largest gain (pp)": {
+      "observed": 31.3443,
+      "expected": 31.3443
+    },
+    "original raw/LP checks": {
+      "observed": [
+        12,
+        1080,
+        8640
+      ],
+      "expected": [
+        12,
+        1080,
+        8640
+      ]
+    },
+    "original LP error under 8e-16": {
+      "observed": true,
+      "expected": true
+    },
+    "finite product checks": {
+      "observed": [
+        140,
+        70,
+        28
+      ],
+      "expected": [
+        140,
+        70,
+        28
+      ]
+    },
+    "two-family checks": {
+      "observed": [
+        196,
+        196,
+        376,
+        588,
+        588,
+        588
+      ],
+      "expected": [
+        196,
+        196,
+        376,
+        588,
+        588,
+        588
+      ]
+    },
+    "critical window constants": {
+      "observed": [
+        0.2451223338,
+        1.19137,
+        1.03499
+      ],
+      "expected": [
+        0.2451223338,
+        1.19137,
+        1.03499
+      ]
+    },
+    "critical finite cases": {
+      "observed": 27,
+      "expected": 27
+    },
+    "robust inverse targets": {
+      "observed": [
+        2,
+        3,
+        null,
+        4
+      ],
+      "expected": [
+        2,
+        3,
+        null,
+        4
+      ]
+    },
+    "marginal identity checks": {
+      "observed": 168,
+      "expected": 168
+    }
+  },
+  "scope": "Numeric reconciliation, not independent mathematical proof or physical validation."
+}

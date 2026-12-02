@@ -1,0 +1,120 @@
+[
+  {
+    "figure": "Fig1_EqualDistances_Reversal",
+    "inputs": [
+      "Figure_Source_10.tsv",
+      "Fig1_Code_E.tsv",
+      "Fig1_Code_O.tsv"
+    ],
+    "objects": {
+      "objects": 195,
+      "types": {
+        "text": 74,
+        "rect": 32,
+        "line": 17,
+        "polyline": 72
+      },
+      "width_mm": 178,
+      "height_mm": 76
+    }
+  },
+  {
+    "figure": "Fig2_Exponents",
+    "inputs": [
+      "Figure_Source_10.tsv",
+      "Geometry_10.json"
+    ],
+    "objects": {
+      "objects": 100,
+      "types": {
+        "text": 31,
+        "line": 35,
+        "polyline": 31,
+        "rect": 3
+      },
+      "width_mm": 178,
+      "height_mm": 77
+    }
+  },
+  {
+    "figure": "Fig3_Relative_Recovery",
+    "inputs": [
+      "BEC_Exponent_Figure_Source.tsv",
+      "Finite_Ratio_Figure_Source.tsv",
+      "BEC_Exponent_12.json"
+    ],
+    "objects": {
+      "objects": 124,
+      "types": {
+        "text": 33,
+        "line": 41,
+        "polyline": 22,
+        "ellipse": 7,
+        "rect": 7,
+        "polygon": 14
+      },
+      "width_mm": 178,
+      "height_mm": 78
+    }
+  },
+  {
+    "figure": "Fig4_Critical_Window_and_Inverse",
+    "inputs": [
+      "Critical_Window_14.tsv",
+      "Critical_Window_14_Exact.json",
+      "Fig4_Inverse_Source.tsv",
+      "frontier14.py"
+    ],
+    "objects": {
+      "objects": 217,
+      "types": {
+        "text": 34,
+        "line": 35,
+        "polyline": 114,
+        "polygon": 4,
+        "ellipse": 15,
+        "rect": 15
+      },
+      "width_mm": 178,
+      "height_mm": 82
+    }
+  },
+  {
+    "figure": "Fig5_Ternary_Boundary",
+    "inputs": [
+      "Fig3_Boundary_Source.tsv",
+      "Fig5_Ternary_Differences.tsv"
+    ],
+    "objects": {
+      "objects": 100,
+      "types": {
+        "text": 33,
+        "line": 37,
+        "polygon": 2,
+        "polyline": 28
+      },
+      "width_mm": 178,
+      "height_mm": 76
+    }
+  },
+  {
+    "figure": "Supplementary_Fig1_Decoder_and_Design",
+    "inputs": [
+      "Decoder_Audit_11.json",
+      "Static_10.json",
+      "Supplementary_Fig1_Comparisons.tsv"
+    ],
+    "objects": {
+      "objects": 218,
+      "types": {
+        "text": 28,
+        "line": 30,
+        "ellipse": 37,
+        "rect": 49,
+        "polygon": 74
+      },
+      "width_mm": 178,
+      "height_mm": 79
+    }
+  }
+]

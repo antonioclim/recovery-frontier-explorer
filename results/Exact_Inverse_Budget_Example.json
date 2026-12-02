@@ -1,0 +1,97 @@
+{
+  "scope": "One four-message block; uniform prior; independent one-read BEC; unit costs; exact whole-message recovery",
+  "delta": "1/2",
+  "E_code": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      0
+    ]
+  ],
+  "O_code": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "values": [
+    {
+      "budget": 0,
+      "E": "1/4",
+      "O": "1/4"
+    },
+    {
+      "budget": 1,
+      "E": "3/8",
+      "O": "3/8"
+    },
+    {
+      "budget": 2,
+      "E": "9/16",
+      "O": "1/2"
+    },
+    {
+      "budget": 3,
+      "E": "23/32",
+      "O": "5/8"
+    },
+    {
+      "budget": 4,
+      "E": "23/32",
+      "O": "47/64"
+    }
+  ],
+  "minimum_budgets": [
+    {
+      "target": "11/20",
+      "E": 2,
+      "O": 3
+    },
+    {
+      "target": "73/100",
+      "E": null,
+      "O": 4
+    }
+  ],
+  "exact_formula_oracle_comparisons": 10,
+  "distinct_new_device_instances": 0
+}
