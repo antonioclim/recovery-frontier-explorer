@@ -1,4 +1,4 @@
-"""Reconcile the headline numerical statements of the research draft with exact records."""
+"""Reconcile the headline numerical statements of the associated research with exact records."""
 from pathlib import Path
 from fractions import Fraction as F
 import json,math,sys

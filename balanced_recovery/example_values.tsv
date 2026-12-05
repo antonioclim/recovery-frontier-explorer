@@ -1,0 +1,5 @@
+construction	messages	coordinates	budget	erasure	E	O
+common lift	32	8	5	1/2	243/1024	239/1024
+common lift	32	8	8	1/2	3871/8192	3977/8192
+rate half repetition	64	12	6	1/2	729/4096	721/4096
+rate half repetition	64	12	12	1/2	120001/262144	123287/262144

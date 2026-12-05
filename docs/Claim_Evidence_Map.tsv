@@ -1,12 +1,12 @@
 claim	main_location	evidence	limitation
 Labelled distance hierarchy	Results 1, eq 1	Supplementary Note 1 and inherited Walsh verification	Full partition geometry excludes physical costs and interactions
 Exact separation exponent	Results 2, eqs 2–3	Note 2; independent recurrence Proof_Audit_11.json	Independent product, uniform prior, perfect unit-cost coordinate reads
-Balanced lift and rate half	Results 2	Note 3, Fig 2 and preserved Phase 10 geometry calculations	Padding dilutes exponent; relative distance vanishes
-BEC ranking reversal	Results 3, eqs 4–5	Note 5; Fig 1; inherited Phase 10 checks and 404 independent figure value checks	Same homogeneous independent BEC; no claim of practical minimum gap
+Balanced lift and rate half	Results 2	Note 3, Fig 2 and archived geometry calculations	Padding dilutes exponent; relative distance vanishes
+BEC ranking reversal	Results 3, eqs 4–5	Note 5; Fig 1; archived erasure checks and 404 independent figure value checks	Same homogeneous independent BEC; no claim of practical minimum gap
 Ternary mechanism boundary	Results: observation-mechanism boundary, eqs 6–7	Note 5; Ternary_11.tsv; Fig 5; 1764 exact comparisons	Four-message family, one read per coordinate, symmetric independent channel, q<=1/2
 Fixed-plan minimax	Results: global recovery under physical uncertainty, eq 8	Note 6; corrected exact rational certificates, 36 cases	Two fixed regimes, independent conditional local channels, deterministic fixed plan
 Common-local gate	Results: global recovery under physical uncertainty	Note 6; 24/36 exact certificates	Sufficient condition, conflict not sufficient for gain
-Three corrections	Results: global recovery under physical uncertainty, Methods	Decoder_Audit_11.json; Raw_Affected_11.json; failure log	Post-hoc correction, no resampling; historical results retained
+Three corrections	Results: global recovery under physical uncertainty, Methods	Decoder_Audit_11.json; Raw_Affected_11.json; Correction_Record.md	Post-hoc correction, no resampling; historical results retained
 Static joint design	Results: global recovery under physical uncertainty	Inherited Static_10.json; Note 6 and supplementary fig 1	Six-site deterministic fixed plan only; all cases meet historical precondition
 Physical grounding	Introduction, Methods, Discussion	Pocher, Gimpel, Desplat, Cai, Shomorony references	Theoretical motivation only; no new device measurements or parameter calibration
 Exact BEC finite product optimum	Results: Exact product recovery; Supplementary Note 7	Exact_BEC_Product_Theorem.md; Finite_Optimum_12.json; Historical_Reconciliation_12.json; Fig 3	Four singleton tests per block, independent uniform labels, homogeneous BEC, one read per coordinate, unit costs; arithmetic complexity not bit complexity
@@ -16,3 +16,7 @@ Exact two-family all-budget frontier	Results: exact product algorithms; Note 8	E
 Common policy and robust inverse	Results: inverse design; Note 8	196 raw optimum and 196 fixed-policy comparisons; 376 inverse checks; Fig 4b and Fig4_Inverse_Source.tsv	Common fixed parameter interval; not a confidence interval; no general minimax interchange
 Joint Gaussian critical window	Results: joint critical window; Note 8	Exact_Frontiers_and_Critical_Window_14.md; Critical_Window_14_Exact.json; Fig 4a	Asymptotic for fixed x,b; finite approximation errors retained
 Marginal gain and finite bounds	Supplementary Note 8	168 exact marginal identities; 27 exact analytic window cases	Arithmetic complexity, not bit complexity; conservative Berry–Esseen bound not used for inverse certification
+Common-complement balanced reversal	Balanced construction	balanced_recovery/model_and_proof.md; verification_results.json	M=2^m, d>=2, homogeneous BEC, common complement; strict full-read interior only
+Simultaneous rate one-half and exact noiseless exponent	Balanced construction	balanced_recovery/model_and_proof.md; example_values.tsv	SPC for M>=8; repetition for M=4; relative distance vanishes; repeated tests allowed
+Unrestricted comparator D	Comparison domain	balanced_recovery/verification_results.json	Does not preserve labelled pair distances
+Absolute success bound	Discussion	balanced_recovery/model_and_proof.md; absolute_success_results.json	Fixed M and interior erasure probability; no absolute reliability guarantee

@@ -1,7 +1,5 @@
-# Version 1.0.0
+# Distribution 1.1.0
 
-Companion to *Equal distances, unequal recoverability under constrained physical access*, a research manuscript prepared for Nature Computational Science. The package contains selected project-owned implementations, generated evidence and figure sources. The private development archives, external publications and third-party upstream archives are excluded. The code imports external libraries installed separately.
+Recovery Frontier Explorer and reproducibility materials for *Equal distances, unequal recoverability under constrained physical access*. Version 1.1.0 adds the balanced-column common-complement construction, its simultaneous rate-half extension, comparator and exact checks. The archived original results and interfaces remain usable. It does not supersede the DOI of version 1.0.0: https://doi.org/10.5281/zenodo.24742774. No version-specific DOI is assigned in this package.
 
-Creator: Antonio Clim, Bucharest University of Economic Studies (ORCID: https://orcid.org/0000-0003-4745-0431). Code and research-asset licences are specified in `LICENSE` and `LICENSING.md`.
-
-The software calculates the declared mathematical models; it does not collect device measurements. The original source provenance and numerical correction record are retained. The complete package can be supplied for editorial review. The version is identified by its SHA-256 manifest. The package itself does not assert a DOI or public repository until externally assigned.
+The package evaluates mathematical and synthetic models, not device measurements. Code and research-asset licences are specified in `LICENSE` and `LICENSING.md`. External dependencies must be installed separately.

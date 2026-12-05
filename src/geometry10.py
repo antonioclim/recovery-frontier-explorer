@@ -1,4 +1,4 @@
-"""Independent bit-mask oracle; no imports from Phase 9 geometry."""
+"""Independent bit-mask oracle; independent of the original geometry implementation."""
 from fractions import Fraction as F
 from functools import lru_cache
 from itertools import product,combinations

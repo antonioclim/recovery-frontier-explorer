@@ -1,4 +1,4 @@
-"""Reconcile the archived nine noiseless optima without shipping private history."""
+"""Reconcile the archived nine noiseless optima from the archived reference values."""
 from pathlib import Path
 from fractions import Fraction as F
 import json

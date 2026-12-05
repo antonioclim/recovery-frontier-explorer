@@ -1,4 +1,4 @@
-"""Deterministic results summary and source data for draft figures."""
+"""Deterministic results summary and source data for research figures."""
 from fractions import Fraction as F
 from pathlib import Path
 import csv,json,statistics as st,math

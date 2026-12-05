@@ -310,5 +310,6 @@
       "expected": 168
     }
   },
-  "scope": "Numeric reconciliation, not independent mathematical proof or physical validation."
+  "scope": "Numeric reconciliation, not independent mathematical proof or physical validation.",
+  "evidence_scope": "Historical acceptance evidence for the original version 1.0.0; not a new execution of 1.1.0."
 }

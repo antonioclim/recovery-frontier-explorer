@@ -1,4 +1,4 @@
-"""Regenerate the six figure sets from sealed source tables and Phase 14 exact frontiers."""
+"""Regenerate the six figure sets from sealed source tables and the exact finite frontiers."""
 from pathlib import Path
 from fractions import Fraction as F
 import csv,json,math

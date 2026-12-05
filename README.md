@@ -1,8 +1,14 @@
-# Recovery Frontier Explorer — version 1.0.0
+# Recovery Frontier Explorer — version 1.1.0
 
-Companion to *Equal distances, unequal recoverability under constrained physical access* (research manuscript prepared for Nature Computational Science).
+Companion to *Equal distances, unequal recoverability under constrained physical access*.
 
 This distribution contains the reproducibility materials for the associated research manuscript. The software evaluates mathematical models; it neither measures devices nor estimates physical erasure rates. No network service is required by the explorer. The project includes the numerical results and exact inputs supporting the manuscript, six figure sets and a clean reproduction driver.
+
+## Scope of version 1.1.0
+
+The original explorer and its numerical models are preserved. The new `balanced_recovery/` component covers a single common complement bit, simultaneous column balance and rate one-half, the noiseless exponent, the four-message comparator, the absolute-success bound and exact examples. It is not a new general-purpose explorer for lifted codes. The full-read threshold and Gaussian window implemented by the HTML/CLI refer to the unlifted four-message products. Repeated partitions are allowed, relative minimum distance vanishes and absolute success may decay even when the relative ranking reverses. See `balanced_recovery/model_and_proof.md` and `docs/Claim_Evidence_Map.tsv`.
+
+The original release remains citable, with version DOI https://doi.org/10.5281/zenodo.24742774. No DOI is preassigned here. The numerical source names are kept for backwards compatibility. `exploratory/` preserves a bounded negative search for stronger invariants; it is not evidence of a universal impossibility. Six source-data workbooks are supplied as display representations; exact JSON/TSV remain authoritative.
 
 ## Start here
 
@@ -13,16 +19,16 @@ Open `Recovery_Frontier_Explorer.html` in a recent browser with JavaScript and B
 Use Python 3.10+ for the explorer; tested with Python 3.13.5 on Linux. Run commands from the extracted package root. The output filenames must not already exist. No additional libraries are necessary for the following commands.
 
 ```powershell
-python -B src/explorer.py certificate --family O --blocks 1 --delta-lo 2/5 --delta-hi 1/2 --target 73/100 --budget 4 --output certificate_O.json
-python -B src/explorer.py verify certificate_O.json
-python -B src/explorer.py frontier --family E --blocks 1 --delta-lo 2/5 --delta-hi 1/2 --output frontier_E.csv
+python -B src/explorer.py certificate --family O --blocks 1 --delta-lo 2/5 --delta-hi 1/2 --target 73/100 --budget 4 --output ../certificate_O.json
+python -B src/explorer.py verify ../certificate_O.json
+python -B src/explorer.py frontier --family E --blocks 1 --delta-lo 2/5 --delta-hi 1/2 --output ../frontier_E.csv
 python -B src/explorer.py ternary --delta 1/2 --q 1/20
 python -B tests/test_release.py
 ```
 
 Expected robust result at target 0.73: E is infeasible at full access, O requires four reads and has success 47/64 at the worst endpoint. At target 0.55, E requires two reads and O three. Verify a downloaded JSON certificate with the same `verify` command, substituting its real path. Exit code 0 denotes an accepted exact certificate; invalid inputs or rejected certificates produce a nonzero exit code. This is a calculation certificate for the declared model, not verification of the supplied physical interval.
 
-Small-code reference: create a plain UTF-8 text file containing 2–8 distinct binary rows of equal length (1–6), then run `python -B src/explorer.py geometry --codebook codebook.txt --delta 1/2 --output geometry.json`. Labels are zero-based in the JSON export and one-based in the displayed HTML distances.
+Small-code reference: create a plain UTF-8 text file containing 2–8 distinct binary rows of equal length (1–6), then run `python -B src/explorer.py geometry --codebook ../codebook.txt --delta 1/2 --output ../geometry.json`. Labels are zero-based in the JSON export and one-based in the displayed HTML distances.
 
 ## Reproduce the research evidence and figures
 
@@ -64,4 +70,8 @@ To rebuild the HTML: `python -B build_explorer.py`. Browser acceptance requires 
 
 ## Integrity, release and citation
 
-Run `python -B verify_manifest.py` on a freshly extracted distribution or a clean checkout before creating output files. The manifests cover the exact files and exclude themselves. Use `python -B reproduce.py` in a new directory; never overwrite the sealed input. See `CITATION.cff` for citation metadata and `LICENSING.md` for the separate code and research-asset licences. Use the actual version DOI when it becomes available.
+Run `python -B verify_manifest.py` on a freshly extracted distribution or a clean checkout before creating output files. The manifests cover the exact files and exclude themselves. Use `python -B reproduce.py` in a new directory; never overwrite the sealed input. See `CITATION.cff` for citation metadata and `LICENSING.md` for the separate code and research-asset licences. The version DOI of the original 1.0.0 material is https://doi.org/10.5281/zenodo.24742774. It does not identify this 1.1.0 distribution. Cite the actual version-specific identifier of 1.1.0 when assigned.
+
+## Added exact checks and unified reproduction
+
+From the package root, run `python -B verify_manifest.py`, then `python -B reproduce_all.py --output ../RecoveryReproduction110` with all dependencies installed. The output directory must be new and outside the package. This verifies the original 17-script workflow, the new standard-library exact calculations and their archived JSON, including the absolute-success bounds. `python -B reproduce_all.py --output ../BalancedOnly --balanced-only` needs only Python. The finite computations are not a formal proof or device validation. The optional negative search is reproduced separately as documented in `exploratory/README.md`. Run `python -B tests/test_manifest.py` to test the integrity checker. A clean Git checkout may have a `.git` directory, which is outside the manifest scope; no other directories or extra files are ignored. Use `-B` to avoid bytecode caches and put all generated outputs outside the distributed tree.

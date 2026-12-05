@@ -305,5 +305,6 @@
       ]
     }
   ],
-  "scope": "Archived exact and synthetic evidence only; no device-level validation."
+  "scope": "Archived exact and synthetic evidence only; no device-level validation.",
+  "evidence_scope": "Historical acceptance evidence for the original version 1.0.0; not a new execution of 1.1.0."
 }
